@@ -1,0 +1,22 @@
+{
+  "system": "graphrag",
+  "id": "G10",
+  "type": "global",
+  "multi_hop": false,
+  "question": "How do OpenAI and Anthropic compare in their history and strategy?",
+  "answer": "The provided context does not contain information about Anthropic, so it is impossible to compare OpenAI and Anthropic based on the text given.\n\nWhile the context provides details about OpenAI (noting its connections to ChatGPT, GPT-3, funding, partnerships, and competition within the AI landscape), **the entity \"Anthropic\" is missing entirely** from all provided clusters. Therefore, no comparison regarding their history or strategy can be made using only this context.",
+  "search_type": "global",
+  "router_correct": true,
+  "verification": null,
+  "keyword_recall": 0.2,
+  "correctness": 0.0,
+  "grounded": 1.0,
+  "judge_reason": "The answer fails to provide the comparison described in the reference answer, though its claim that Anthropic is absent from the given context is accurate.",
+  "latency_s": 15.97,
+  "llm_calls": 2,
+  "prompt_tokens": 628,
+  "completion_tokens": 99,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Community, 373 entities, relevance=0.41]\nThis cluster of the knowledge graph revolves around the development and impact of artificial intelligence, particularly OpenAI and its associated entities, such as ChatGPT and GPT-3. The entities are connected through relationships of founding, funding, partnership, and competition, highlighting the complex web of interactions between AI companies, investors, and researchers. The main theme of this cluster is the rapid advancement of AI technology and its far-reaching implications for various aspects of society, including privacy, surveillance, and technological governance. The relationships between these entities demonstrate the intricate dance between innovation, investment, and regulation in the AI landscape.\n\n---\n\n[Community, 25 entities, relevance=0.32]\nThis cluster of the knowledge graph revolves around the AI open-source community, where entities like Meta, Hugging Face, and EleutherAI are active contributors. The community is focused on developing and sharing open-weight models, such as Llama 2, Mistral, and Stable Diffusion, which enable fine-tuning and have various applications, but also raise concerns about bioterrorism and security measures. The relationships between these entities highlight the importance of pre-release audits, cost-benefit analyses, and licensing under frameworks like the Apache License to ensure responsible development and use of these models. The cluster also touches on legal issues, such as a suit filed by authors against Meta, and the role of prompt engineering and few-shot prompting in AI model development.\n\n---\n\n[Community, 11 entities, relevance=0.30]\nThis cluster of the knowledge graph revolves around the theme of employment and its intersections with technology, ethics, and social policy. Economists study and highlight the risks of redundancies and unemployment, which can be mitigated by social policies aiming for full employment, but are also exacerbated by the increasing use of robots and AI. The relationships between these entities also touch on ethical considerations, drawing analogies between the treatment of sentient AI and historical moral blind spots such as slavery and factory farming. Overall, this cluster represents a complex exploration of the impact of technological advancements on employment and societal welfare."
+}

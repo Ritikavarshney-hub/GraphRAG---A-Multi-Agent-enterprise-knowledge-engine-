@@ -1,0 +1,22 @@
+{
+  "system": "graphrag",
+  "id": "G02",
+  "type": "global",
+  "multi_hop": false,
+  "question": "What are the main types of machine learning?",
+  "answer": "The provided context does not answer the question. While it discusses the general process of machine learning (using learning data sets and training examples to build models), and compares Machine Learning Algorithms to traditional statistical techniques like Ordinary Least Squares (OLS), it does not list or define the main *types* of machine learning (e.g., supervised, unsupervised, reinforcement learning).",
+  "search_type": "global",
+  "router_correct": true,
+  "verification": null,
+  "keyword_recall": 1.0,
+  "correctness": 0.0,
+  "grounded": 1.0,
+  "judge_reason": "The system answer fails to provide the main types of machine learning, so it is incorrect, but its claim that the context lacks that information is accurate.",
+  "latency_s": 15.21,
+  "llm_calls": 2,
+  "prompt_tokens": 529,
+  "completion_tokens": 77,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Community, 7 entities, relevance=0.57]\nThis cluster of the knowledge graph revolves around the concept of machine learning, where a learning machine utilizes a learning data set and training examples to build a general model. The learning machine's objective is to achieve generalisation, which is also the goal of the learner, indicating a collaborative or parallel effort. The training examples are sampled from a probability distribution, serving as the foundation for the learning machine's development of the general model. The entities in this cluster collectively represent the process of machine learning, from data collection to model building and generalisation.\n\n---\n\n[Community, 5 entities, relevance=0.49]\nThis cluster is about machine learning algorithms (MLAs) and their relationships with various statistical techniques. MLAs utilize feature engineering and combining forecasts to improve their performance, and are shown to surpass traditional methods like ordinary least squares (OLS). OLS is a type of linear technique, highlighting the contrast between linear approaches and more advanced MLA methods. The cluster suggests that MLAs offer advantages over linear techniques, particularly OLS, in certain applications.\n\n---\n\n[Community, 5 entities, relevance=0.48]\nThis cluster of the knowledge graph revolves around Machine Learning Algorithms (MLAs) and their relationships with various statistical techniques. MLAs utilize Feature Engineering and Combining Forecasts to improve their performance, and are noted to surpass the capabilities of Ordinary Least Squares (OLS), a type of Linear Technique. The entities in this cluster are interconnected through their roles in predictive modeling and data analysis, highlighting the strengths and applications of MLAs in comparison to traditional linear methods. Overall, the cluster represents a subset of machine learning and statistical modeling concepts."
+}

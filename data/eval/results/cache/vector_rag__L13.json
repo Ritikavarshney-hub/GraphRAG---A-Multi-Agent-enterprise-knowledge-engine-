@@ -1,0 +1,22 @@
+{
+  "system": "vector_rag",
+  "id": "L13",
+  "type": "local",
+  "multi_hop": false,
+  "question": "Which approximate nearest neighbor method has been among the best performers in recent vector search benchmarks?",
+  "answer": "Based on the provided context, **Hierarchical Navigable Small World (HNSW)**-based implementations have been among the best performers in recent benchmarks.",
+  "search_type": null,
+  "router_correct": null,
+  "verification": null,
+  "keyword_recall": 1.0,
+  "correctness": 1.0,
+  "grounded": 1.0,
+  "judge_reason": "The answer correctly identifies HNSW as the top ANN method and this claim is directly supported by the retrieved context.",
+  "latency_s": 9.2,
+  "llm_calls": 1,
+  "prompt_tokens": 503,
+  "completion_tokens": 32,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Document excerpt, score=0.64]\nPerformance improves by optimizing how vector similarities are calculated. Dot products enhance similarity scoring, while approximate nearest neighbor (ANN) searches improve retrieval efficiency over K-nearest neighbors (KNN) searches.\nAccuracy may be improved with Late Interactions, which allow the system to compare words more precisely after retrieval. This helps refine document ranking and improve search relevance.\nHybrid vector approaches may be used to combine dense vector representations w\n\n---\n\n[Document excerpt, score=0.61]\n== Techniques ==\nCommon techniques for similarity search on high-dimensional vectors include:\n\nHierarchical Navigable Small World (HNSW) graphs\nLocality-sensitive hashing (LSH) and sketching\nProduct quantization (PQ)\nInverted files\nThese techniques may also be combined in vector search systems.\nIn recent benchmarks, HNSW-based implementations have been among the best performers. Conferences such as the International Conference on Similarity Search and Applications (SISAP) and the Conference on N\n\n---\n\n[Document excerpt, score=0.52]\nA vector database, vector store or vector search engine is a database that stores and retrieves embeddings of data in vector space. Vector databases typically implement approximate nearest neighbor algorithms so users can search for records semantically similar to a given input, unlike traditional databases which primarily look up records by exact match. Use-cases for vector databases include similarity search, semantic search, multi-modal search, recommendations engines, object detection, and r\n\n---\n\n[Document excerpt, score=0.48]\n== Implementations ==\n\n\n== See also ==\nCurse of dimensionality – Difficulties arising when analyzing data with many aspects (\"dimensions\")\nGraph database – Database using graph structures for queries\nMachine learning – Subset of artificial intelligence\nNearest neighbor search – Optimization problem in computer science\nRecommender system – System to predict users' preferences\n\n\n== References ==\n\n\n== External links ==\nSawers, Paul (2024-04-20). \"Why vector databases are having a moment as the AI h"
+}

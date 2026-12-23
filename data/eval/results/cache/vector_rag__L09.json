@@ -1,0 +1,22 @@
+{
+  "system": "vector_rag",
+  "id": "L09",
+  "type": "local",
+  "multi_hop": false,
+  "question": "Who wrote ELIZA, and what did it simulate?",
+  "answer": "ELIZA was written by Joseph Weizenbaum and it simulated Rogerian psychotherapy.",
+  "search_type": null,
+  "router_correct": null,
+  "verification": null,
+  "keyword_recall": 1.0,
+  "correctness": 1.0,
+  "grounded": 1.0,
+  "judge_reason": "The answer correctly states Joseph Weizenbaum wrote ELIZA and it simulated Rogerian psychotherapy, both supported by the retrieved document.",
+  "latency_s": 9.19,
+  "llm_calls": 1,
+  "prompt_tokens": 534,
+  "completion_tokens": 18,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Document excerpt, score=0.53]\n1960s: Some notably successful natural language processing systems developed in the 1960s were SHRDLU, a natural language system working in restricted \"blocks worlds\" with restricted vocabularies, and ELIZA, a simulation of Rogerian psychotherapy, written by Joseph Weizenbaum between 1964 and 1966. Despite using minimal information about human thought or emotion, ELIZA was able to produce interactions that appeared human-like. When the \"patient\" exceeded the very small knowledge base, ELIZA migh\n\n---\n\n[Document excerpt, score=0.39]\n1970s: During the 1970s, many programmers began to write \"conceptual ontologies\", which structured real-world information into computer-understandable data.  Examples are MARGIE (Schank, 1975), SAM (Cullingford, 1978), PAM (Wilensky, 1978), TaleSpin (Meehan, 1976), QUALM (Lehnert, 1977), Politics (Carbonell, 1979), and Plot Units (Lehnert 1981). During this time, the first chatterbots were written (e.g., PARRY).\n\n---\n\n[Document excerpt, score=0.35]\n==== Symbolic AI and its limits ====\nSymbolic AI (or \"GOFAI\") simulated the high-level conscious reasoning that people use when they solve puzzles, express legal reasoning and do mathematics. It was highly successful at some \"intelligent\" tasks such as algebra or IQ tests. In 1976, Newell and Simon proposed the physical symbol systems hypothesis: \"A physical symbol system has the necessary and sufficient means of general intelligent action.\"\n\n---\n\n[Document excerpt, score=0.35]\nWith the advent of Claude Code, vibe coding, a programming approach in which users describe desired outcomes in natural language and let an AI agent write the code, became increasingly popular. The term was coined by AI researcher Andrej Karpathy in February 2025 and rapidly gained popularity as AI coding tools became more ubiquitous."
+}

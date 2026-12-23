@@ -1,0 +1,22 @@
+{
+  "system": "vector_rag",
+  "id": "L06",
+  "type": "local",
+  "multi_hop": false,
+  "question": "What test did Alan Turing propose in 1950, and what does it measure?",
+  "answer": "Based on the provided context, Alan Turing proposed the **Turing test** in 1950. It measures **intelligence**.",
+  "search_type": null,
+  "router_correct": null,
+  "verification": null,
+  "keyword_recall": 0.5,
+  "correctness": 0.5,
+  "grounded": 1.0,
+  "judge_reason": "The answer identifies the Turing test but oversimplifies its measure as 'intelligence' rather than specifically the ability to simulate human conversation, making it partially correct but fully supported by the context.",
+  "latency_s": 8.92,
+  "llm_calls": 1,
+  "prompt_tokens": 530,
+  "completion_tokens": 28,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Document excerpt, score=0.64]\nThe study of mechanical or \"formal\" reasoning began with philosophers and mathematicians in antiquity. The study of logic led directly to Alan Turing's theory of computation, which suggested that a machine, by shuffling symbols as simple as \"0\" and \"1\", could simulate any conceivable form of mathematical reasoning. This, along with concurrent discoveries in cybernetics, information theory and neurobiology, led researchers to consider the possibility of building an \"electronic brain\". They develo\n\n---\n\n[Document excerpt, score=0.61]\n== Philosophy ==\n\nPhilosophical debates have historically sought to determine the nature of intelligence and how to make intelligent machines. Another major focus has been whether machines can be conscious, and the associated ethical implications. Many other topics in philosophy are relevant to AI, such as epistemology and free will. Rapid advancements have intensified public discussions on the philosophy and ethics of AI.\n\n\n=== Defining artificial intelligence ===\n\nAlan Turing investigated whet\n\n---\n\n[Document excerpt, score=0.61]\n== History ==\n\nNatural language processing has its roots in the 1950s. Already in 1950, Alan Turing published an article titled \"Computing Machinery and Intelligence,\" which proposed what is now called the Turing test as a criterion of intelligence, though at the time that was not articulated as a problem separate from artificial intelligence. The proposed test includes a task that involves the automated interpretation and generation of natural language.\n\n\n=== Symbolic NLP (1950s – early 1990s) \n\n---\n\n[Document excerpt, score=0.51]\nResearchers in the 1960s and the 1970s worked under the belief that their methods would eventually succeed in creating a machine with general intelligence and considered this the goal of their field. In 1965 Herbert Simon predicted, \"machines will be capable, within twenty years, of doing any work a man can do\". In 1967 Marvin Minsky agreed, writing that \"within a generation ... the problem of creating 'artificial intelligence' will substantially be solved\". They had, however, underestimated the"
+}

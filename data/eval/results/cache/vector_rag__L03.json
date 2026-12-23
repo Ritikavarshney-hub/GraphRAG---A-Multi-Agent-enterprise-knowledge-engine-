@@ -1,0 +1,22 @@
+{
+  "system": "vector_rag",
+  "id": "L03",
+  "type": "local",
+  "multi_hop": false,
+  "question": "What is the name of the technique Anthropic uses to train Claude to follow a written set of principles?",
+  "answer": "The technique is called **constitutional AI**.",
+  "search_type": null,
+  "router_correct": null,
+  "verification": null,
+  "keyword_recall": 1.0,
+  "correctness": 1.0,
+  "grounded": 1.0,
+  "judge_reason": "The answer correctly names the technique as constitutional AI and this is directly supported by the provided context.",
+  "latency_s": 2.6,
+  "llm_calls": 1,
+  "prompt_tokens": 463,
+  "completion_tokens": 9,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Document excerpt, score=0.49]\nAnthropic's flagship product line is the \"Claude\" series of large language models, which some employees believe is a reference to mathematician Claude Shannon. One of the techniques used to fine-tune Claude models is called \"constitutional AI\", in which the LLM is trained to adhere to a set of principles called a constitution. The company makes the models available via a web interface, an API, iOS and Android apps, Linux, Mac and Windows desktop apps, and cloud computing platforms including Amaz\n\n---\n\n[Document excerpt, score=0.47]\n=== Interpretability ===\nAnthropic carries out and publishes research on the interpretability of machine learning systems. It has done research on \"features\" (patterns of neural activation in a neural network that correspond to concepts). In 2024, using a compute-intensive technique called \"dictionary learning\", Anthropic identified millions of these patterns in Claude, such as one associated with the Golden Gate Bridge. In March 2025, Anthropic's research suggested that multilingual LLMs partia\n\n---\n\n[Document excerpt, score=0.43]\nAnthropic develops the LLM Claude in four tiers: Mythos/Fable, Opus, Sonnet, and Haiku. Claude is accessible via an online chatbot, an API, and Anthropic's agent harnesses: Claude Code, Design, and Science. Its model class Claude Mythos, a less restricted version of Fable, is available only to approved US organizations with a cybersecurity and life sciences focus. Anthropic's Project Panama buys and destructively scans millions of books to provide training data for Claude. Before Project Panama,\n\n---\n\n[Document excerpt, score=0.43]\nOther approaches include Wendell Wallach's \"artificial moral agents\" and Stuart J. Russell's three principles for developing provably beneficial machines."
+}

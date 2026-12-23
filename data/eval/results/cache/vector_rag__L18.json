@@ -1,0 +1,22 @@
+{
+  "system": "vector_rag",
+  "id": "L18",
+  "type": "local",
+  "multi_hop": true,
+  "question": "Anthropic was founded by former employees of another company. Who were that company's co-chairs when it was founded?",
+  "answer": "The provided context states that Anthropic was founded in January 2021 by former employees of **OpenAI** (specifically mentioning Daniela Amodei and Dario Amodei). However, the context **does not contain information** about who the co-chairs of OpenAI were when it was founded. The excerpts only mention OpenAI in the context of where Anthropic's founders previously worked.",
+  "search_type": null,
+  "router_correct": null,
+  "verification": null,
+  "keyword_recall": 0.333,
+  "correctness": 0.0,
+  "grounded": 1.0,
+  "judge_reason": "The system answer fails to provide the correct co-chairs (Elon Musk and Sam Altman) despite the reference, but correctly notes that the given context lacks that information.",
+  "latency_s": 9.25,
+  "llm_calls": 1,
+  "prompt_tokens": 565,
+  "completion_tokens": 83,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Document excerpt, score=0.54]\nAnthropic was founded in January 2021 by seven former employees of OpenAI, including siblings Daniela Amodei and Dario Amodei, the latter of whom was OpenAI's Vice President of Research. They raised $124 million in May 2021. In the summer of 2022, Anthropic finished training the first version of Claude but did not immediately release it, citing a need for further internal safety testing and a desire to avoid initiating a potentially hazardous race to develop increasingly powerful AI systems. It \n\n---\n\n[Document excerpt, score=0.54]\nAnthropic's Long-Term Benefit Trust (LTBT) is a nonprofit purpose trust whose goal is to \"responsibly develop and maintain advanced AI for the long-term benefit of humanity.\" The trust holds the sole Class T share of the PBC, which allows it to elect a majority of the directors to Anthropic's board. The remaining board members are elected by the holders of Class A and Class F shares, voting together, with Anthropic Founders, LLC holding 50.1% of the combined voting power through its Class F shar\n\n---\n\n[Document excerpt, score=0.54]\nIn January 2026, Anthropic introduced a division called \"Labs\", co-led by Mike Krieger, formerly the company's chief product officer. In March 2026, Anthropic launched the Anthropic Institute, a think tank studying AI, led by Jack Clark.\nThe Wall Street Journal wrote that Daniela Amodei oversees Anthropic's \"day-to-day operations and manages the executive team\" while Dario Amodei serves as its \"ideological leader\", with only one direct report.\n\n---\n\n[Document excerpt, score=0.51]\nAnthropic, PBC is an American artificial intelligence (AI) public benefit corporation headquartered in San Francisco, California. Its flagship product is Claude, a series of proprietary large language models (LLMs). In January 2021, Anthropic was founded by former members of OpenAI over disagreements on AI safety, including siblings Daniela Amodei and Dario Amodei, who are president and CEO, respectively. Anthropic's initial public offering in November 2026 was the largest ever by amount raised,"
+}

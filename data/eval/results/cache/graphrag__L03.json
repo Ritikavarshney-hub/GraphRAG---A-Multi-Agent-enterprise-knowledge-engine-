@@ -1,0 +1,22 @@
+{
+  "system": "graphrag",
+  "id": "L03",
+  "type": "local",
+  "multi_hop": false,
+  "question": "What is the name of the technique Anthropic uses to train Claude to follow a written set of principles?",
+  "answer": "The technique is called **constitutional AI**.\n\nAccording to the context, \"One of the techniques used to fine-tune Claude models is called 'constitutional AI', in which the LLM is trained to adhere to a set of principles called a constitution.\"",
+  "search_type": "local",
+  "router_correct": true,
+  "verification": null,
+  "keyword_recall": 1.0,
+  "correctness": 1.0,
+  "grounded": 1.0,
+  "judge_reason": "The answer correctly names the technique as constitutional AI and this is directly supported by the provided context.",
+  "latency_s": 4.9,
+  "llm_calls": 2,
+  "prompt_tokens": 867,
+  "completion_tokens": 53,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Document excerpt, score=0.49]\nAnthropic's flagship product line is the \"Claude\" series of large language models, which some employees believe is a reference to mathematician Claude Shannon. One of the techniques used to fine-tune Claude models is called \"constitutional AI\", in which the LLM is trained to adhere to a set of principles called a constitution. The company makes the models available via a web interface, an API, iOS and Android apps, Linux, Mac and Windows desktop apps, and cloud computing platforms including Amaz\n\n---\n\n[Document excerpt, score=0.47]\n=== Interpretability ===\nAnthropic carries out and publishes research on the interpretability of machine learning systems. It has done research on \"features\" (patterns of neural activation in a neural network that correspond to concepts). In 2024, using a compute-intensive technique called \"dictionary learning\", Anthropic identified millions of these patterns in Claude, such as one associated with the Golden Gate Bridge. In March 2025, Anthropic's research suggested that multilingual LLMs partia\n\n---\n\n[Document excerpt, score=0.43]\nAnthropic develops the LLM Claude in four tiers: Mythos/Fable, Opus, Sonnet, and Haiku. Claude is accessible via an online chatbot, an API, and Anthropic's agent harnesses: Claude Code, Design, and Science. Its model class Claude Mythos, a less restricted version of Fable, is available only to approved US organizations with a cybersecurity and life sciences focus. Anthropic's Project Panama buys and destructively scans millions of books to provide training data for Claude. Before Project Panama,\n\n---\n\n[Document excerpt, score=0.43]\nOther approaches include Wendell Wallach's \"artificial moral agents\" and Stuart J. Russell's three principles for developing provably beneficial machines.\n\n---\n\n[Graph facts about 'Artificial Moral Agents']\nArtificial Moral Agents -[PART_OF]-> Machine Ethics\nWendell Wallach -[PROPOSED]-> Artificial Moral Agents\n\n---\n\n[Graph facts about 'Machine Learning System']\nMachine Learning System -[TRAINED_ON]-> Job Hiring Data\nMachine Learning System -[EXHIBITED]-> Algorithmic Bias\nArtificial Neural Networks -[PART_OF]-> Machine Learning System\nMachine Learning Model -[USED_IN]-> Machine Learning System\n\n---\n\n[Graph facts about 'Large Language Models']\nLarge Language Models -[EXPANDED_INTEREST_IN]-> Knowledge Graphs\nLarge Language Models -[USED_TO_GENERATE]-> Knowledge Graphs\nLarge Language Models -[USED_FOR]-> Entity Alignment\nLarge Language Models -[PRODUCES]-> Embeddings\nLarge Language Models -[GENERATES_OUTPUT_FROM]-> Query\nLarge Language Models -[GENERATES_OUTPUT_FROM]-> Document\nResearchers -[RAISED_CONCERNS_ABOUT]-> Large Language Models\nHallucinations -[PART_OF]-> Large Language Models\nTraining Data -[USED_BY]-> Large Language Models\nGenerative Pre-trained Transformers -[IS_A]-> Large Language Models\nGraphRAG -[EXEMPLIFIES_USE_OF]-> Large Language Models\nBERT -[IS_A]-> Large Language Models"
+}

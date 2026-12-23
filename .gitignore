@@ -4,3 +4,6 @@ __pycache__/
 .env
 data/raw/*.txt
 data/processed/*.jsonl
+.qdrant_storage/
+data/raw/
+.qdrant-initialized

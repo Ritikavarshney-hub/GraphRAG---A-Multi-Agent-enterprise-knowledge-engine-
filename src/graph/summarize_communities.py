@@ -15,7 +15,7 @@ COMMUNITIES_PATH = Path(__file__).resolve().parents[2] / "data" / "processed" / 
 SUMMARIES_PATH = Path(__file__).resolve().parents[2] / "data" / "processed" / "community_summaries.json"
 
 client = Groq(api_key=settings.groq_api_key)
-MODEL_NAME = "llama-3.3-70b-versatile"
+MODEL_NAME = settings.llm_model
 
 SUMMARY_PROMPT = """You are summarizing one cluster of a knowledge graph for a
 retrieval system. Below is a list of entities in this cluster and the

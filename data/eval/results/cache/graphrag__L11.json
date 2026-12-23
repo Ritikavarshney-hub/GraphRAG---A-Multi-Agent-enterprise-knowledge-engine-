@@ -1,0 +1,22 @@
+{
+  "system": "graphrag",
+  "id": "L11",
+  "type": "local",
+  "multi_hop": false,
+  "question": "How much did Amazon initially invest in Anthropic when it announced their partnership in September 2023?",
+  "answer": "Based on the context provided, in September 2023, Amazon announced a partnership with Anthropic and became a minority stakeholder by initially investing **$1.25 billion**.",
+  "search_type": "local",
+  "router_correct": true,
+  "verification": null,
+  "keyword_recall": 1.0,
+  "correctness": 1.0,
+  "grounded": 1.0,
+  "judge_reason": "The answer correctly states the $1.25 billion initial investment and this figure is directly supported by the retrieved document.",
+  "latency_s": 17.0,
+  "llm_calls": 2,
+  "prompt_tokens": 968,
+  "completion_tokens": 41,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Document excerpt, score=0.87]\nIn April 2022, Anthropic announced it had received $580 million in funding, including a $500 million investment from FTX under the leadership of Sam Bankman-Fried. In September 2023, Amazon announced a partnership with Anthropic. Amazon became a minority stakeholder by initially investing $1.25 billion and planning a total investment of $4 billion. The remaining $2.75 billion was invested in March 2024.\nIn November 2024, Amazon invested another $4 billion, doubling its total investment. As part \n\n---\n\n[Document excerpt, score=0.68]\nOn February 12, 2026, Anthropic announced that it had raised $30 billion in a Series G funding round, bringing its post-money valuation to $380 billion. In May 2026, Anthropic announced it had raised $65 billion of investment from multiple investors, including Altimeter Capital, Dragoneer Investment Group, and Sequoia Capital. The investment round valued the company at $965 billion.\nIn May 2026, Anthropic, in collaboration with Blackstone, Hellman & Friedman, Goldman Sachs, and others, created O\n\n---\n\n[Document excerpt, score=0.68]\nIn October 2023, Google invested $500 million in Anthropic and committed to an additional $1.5 billion over time. In March 2025, Google agreed to invest another $1 billion in Anthropic. Anthropic raised $3.5 billion in a Series E funding round in March 2025, achieving a post-money valuation of $61.5 billion, led by Lightspeed Venture Partners with participation by several major investors.\nIn September 2025, Anthropic completed a Series F funding round, raising $13 billion at a post-money valuati\n\n---\n\n[Document excerpt, score=0.62]\nIn September 2025, Anthropic announced that it would stop selling its products to groups majority-owned by Chinese, Russian, Iranian, or North Korean entities due to national security concerns. In October 2025, Anthropic announced a cloud partnership with Google, giving it access to up to one million of Google's custom Tensor Processing Units (TPUs), potentially adding more than one gigawatt of AI compute capacity by 2026. In November, Nvidia and Microsoft were expected to invest up to $15 billi\n\n---\n\n[Graph facts about 'Tensor Processing Units (TPUs)']\nOpenAI -[USES]-> Tensor Processing Units (TPUs)\n\n---\n\n[Graph facts about 'Amazon Web Services (AWS)']\nOpenAI -[FUNDED_BY]-> Amazon Web Services (AWS)\n\n---\n\n[Graph facts about 'Artificial Intelligence']\nArtificial Intelligence -[INVOLVES]-> Learning\nArtificial Intelligence -[HAS_GOAL]-> Learning\nArtificial Intelligence -[INVOLVES]-> Reasoning\nArtificial Intelligence -[HAS_GOAL]-> Reasoning\nArtificial Intelligence -[INVOLVES]-> Problem-Solving\nArtificial Intelligence -[INVOLVES]-> Perception\nWikipedia -[HOSTS_ARTICLE_ABOUT]-> Artificial Intelligence\nVirtual Assistants -[POWERED_BY]-> Artificial Intelligence\nGenerative AI -[PART_OF]-> Artificial Intelligence\nGenerative AI -[PART_OF]-> Artificial Intelligence\nGenerative AI -[SUBTYPE_OF]-> Artificial Intelligence\nArtificial General Intelligence -[IS_TYPE_OF]-> Artificial Intelligence"
+}

@@ -1,0 +1,22 @@
+{
+  "system": "vector_rag",
+  "id": "L20",
+  "type": "local",
+  "multi_hop": true,
+  "question": "The AI researcher who coined the term \"vibe coding\" was also one of OpenAI's founders. Who is it, and when was the term coined?",
+  "answer": "Based on the provided context, the term \"vibe coding\" was coined by **Andrej Karpathy** in **February 2025**.\n\nHowever, the provided context **does not support** the claim that Andrej Karpathy was one of OpenAI's founders. The text mentions OpenAI's founding and mission but does not list its founders or link Andrej Karpathy to the organization's founding. Therefore, while the first part of the question is answered, the premise regarding him being an OpenAI founder is not verified by the context.",
+  "search_type": null,
+  "router_correct": null,
+  "verification": null,
+  "keyword_recall": 1.0,
+  "correctness": 1.0,
+  "grounded": 1.0,
+  "judge_reason": "The answer correctly identifies Andrej Karpathy and February 2025, matching the reference, and all statements are supported by the provided context.",
+  "latency_s": 10.17,
+  "llm_calls": 1,
+  "prompt_tokens": 444,
+  "completion_tokens": 116,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Document excerpt, score=0.73]\nWith the advent of Claude Code, vibe coding, a programming approach in which users describe desired outcomes in natural language and let an AI agent write the code, became increasingly popular. The term was coined by AI researcher Andrej Karpathy in February 2025 and rapidly gained popularity as AI coding tools became more ubiquitous.\n\n---\n\n[Document excerpt, score=0.48]\nThe term machine learning was coined in 1959 by Arthur Samuel, an IBM employee and pioneer in the field of computer gaming and artificial intelligence. The synonym self-teaching computers was also used during this time period.\n\n---\n\n[Document excerpt, score=0.46]\nUp to this time, most of AI's funding had gone to projects that used high-level symbols to represent mental objects like plans, goals, beliefs, and known facts. In the 1980s, some researchers began to doubt that this approach would be able to imitate all the processes of human cognition, especially perception, robotics, learning and pattern recognition, and began to look into \"sub-symbolic\" approaches. Rodney Brooks rejected \"representation\" in general and focused directly on engineering machine\n\n---\n\n[Document excerpt, score=0.45]\nIn its founding charter, OpenAI defined its mission as ensuring that artificial general intelligence (AGI) \"benefits all of humanity\", and stated an intention to collaborate openly with other institutions by making certain patents and research publicly available, but later restricted access to its most capable models, citing competitive and safety concerns. OpenAI was initially run from Brockman's living room. In September 2016, it moved to the Pioneer Building in the Mission District, San Franc"
+}

@@ -1,0 +1,22 @@
+{
+  "system": "vector_rag",
+  "id": "L08",
+  "type": "local",
+  "multi_hop": false,
+  "question": "Which paper introduced the transformer architecture, and in what year?",
+  "answer": "The transformer architecture was introduced in 2017 by the paper \"Attention Is All You Need\".",
+  "search_type": null,
+  "router_correct": null,
+  "verification": null,
+  "keyword_recall": 1.0,
+  "correctness": 1.0,
+  "grounded": 1.0,
+  "judge_reason": "The answer correctly states the paper and year, and this information is directly supported by the retrieved excerpts.",
+  "latency_s": 9.84,
+  "llm_calls": 1,
+  "prompt_tokens": 518,
+  "completion_tokens": 22,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Document excerpt, score=0.38]\n=== Alternatives to transformers ===\nSince the transformer architecture was released in 2017, research has found effective recurrent architectures that mitigate some of the traditional downsides of recurrent neural networks (RNNs), such as unstable or inefficient training, while preserving their efficient inference. In particular, these typically involve using a linear recurrence, as demonstrated in architectures such as RWKV, Mamba, and Kimi Delta Attention. Transformers and RNNs have also been\n\n---\n\n[Document excerpt, score=0.37]\nAt the 2017 NeurIPS conference, Google researchers introduced the transformer architecture in their landmark paper \"Attention Is All You Need\". This paper's goal was to improve upon 2014 seq2seq technology, and was based mainly on the attention mechanism developed by Bahdanau et al. in 2014. The following year in 2018, BERT was introduced and quickly became \"ubiquitous\". Though the original transformer has both encoder and decoder blocks, BERT is an encoder-only model. Academic and research usag\n\n---\n\n[Document excerpt, score=0.32]\nartificial neural networks became increasingly used for machine learning applications instead, and increasingly differed from their biological counterparts.\nIn 1969, Marvin Minsky and Seymour Papert analyzed the limitations of single-layer perceptrons in their book Perceptrons, and this critique led to a decline in funding and interest in neural-network research that some authors describe as an \"AI winter\".\nResearch on neural networks revived in the 1980s with the development and popularization \n\n---\n\n[Document excerpt, score=0.32]\nArtificial intelligence was founded as an academic discipline in 1956. The field went through multiple cycles of optimism throughout its history, alternating with periods of disappointment and loss of funding known as AI winters. Funding and interest increased substantially after 2012, when graphics processing units (GPUs) started being used to accelerate neural networks, and deep learning outperformed previous AI techniques. This growth accelerated further after 2017 with transformer architectu"
+}

@@ -1,0 +1,22 @@
+{
+  "system": "graphrag",
+  "id": "L07",
+  "type": "local",
+  "multi_hop": false,
+  "question": "When did Google introduce its Knowledge Graph, and which sources did it build on?",
+  "answer": "The provided context does not contain the specific date when Google introduced its Knowledge Graph, nor does it list the specific sources (such as DBpedia, Freebase, or Wikidata) that it was built on.\n\nWhile the first community context mentions \"Google\" and knowledge graphs like \"DBpedia, Freebase, and Wikidata\" in separate lists of entities, it does not explicitly state that Google's Knowledge Graph was built on these specific sources or provide the introduction date. A third context discusses Alan Turing but is unrelated to Google's Knowledge Graph launch details.\n\n**Missing Information:**\n1. The specific date or year Google introduced its Knowledge Graph.\n2. An explicit statement linking Google's Knowledge Graph to specific source datasets (e.g., confirming it was built on DBpedia, Freebase, or other specific sources).",
+  "search_type": "global",
+  "router_correct": false,
+  "verification": null,
+  "keyword_recall": 0.5,
+  "correctness": 0.0,
+  "grounded": 1.0,
+  "judge_reason": "The system answer fails to provide the correct year and sources, contradicting the reference answer, though its claim that the context lacks that information is accurate.",
+  "latency_s": 19.7,
+  "llm_calls": 2,
+  "prompt_tokens": 656,
+  "completion_tokens": 169,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Community, 81 entities, relevance=0.62]\nThis cluster of the knowledge graph revolves around the theme of artificial intelligence, machine learning, and knowledge graphs, with a focus on their development and application by Google and other organizations. The entities in this cluster represent various technologies, tools, and concepts related to AI and machine learning, such as Google Search, Google Translate, and neural machine translation, as well as knowledge graphs like DBpedia, Freebase, and Wikidata. The relationships between these entities highlight issues like racial bias and algorithmic fairness, particularly in the context of machine learning algorithms and their use in real-world applications. Overall, this cluster explores the complex and interconnected nature of AI and knowledge graphs, and the challenges and opportunities that arise from their development and deployment.\n\n---\n\n[Community, 89 entities, relevance=0.57]\nThis cluster of the knowledge graph is about the concept of knowledge graphs and their applications in various domains, including artificial intelligence, natural language processing, and data management. The entities in this cluster represent a complex network of relationships between knowledge bases, ontologies, and graph-structured data models, which enable the representation, integration, and reasoning of knowledge from diverse sources. The main theme revolves around the use of knowledge graphs by prominent companies like Facebook, Apple, and LinkedIn to power targeted advertising, image recognition, and semantic search, among other applications. The cluster also touches on the development of graph databases, data reasoning, and knowledge graph embeddings, highlighting the interconnectedness of these concepts in the broader landscape of artificial intelligence and data science.\n\n---\n\n[Community, 63 entities, relevance=0.51]\nThis cluster of the knowledge graph is about the development and implications of artificial intelligence, including its history, key concepts, and relationships to human intelligence, ethics, and employment. The entities in this cluster represent a complex web of ideas and researchers, from pioneers like Alan Turing and Isaac Asimov to modern concepts like generative AI and machine ethics. The connections between these entities reveal a narrative about the evolution of AI research, its applications, and its potential impact on society, including job displacement and the need for ethical considerations. The overall theme is the rapid advancement of AI and its far-reaching consequences for humanity."
+}

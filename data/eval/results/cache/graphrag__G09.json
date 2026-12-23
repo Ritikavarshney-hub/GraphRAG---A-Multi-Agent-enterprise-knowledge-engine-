@@ -1,0 +1,22 @@
+{
+  "system": "graphrag",
+  "id": "G09",
+  "type": "global",
+  "multi_hop": false,
+  "question": "How do vector databases support AI applications?",
+  "answer": "Based on the provided context, vector databases support AI applications by fulfilling a central role in **improving document retrieval**. Specifically, **retriever-centric methods** leverage vector databases to enhance the **efficiency and effectiveness** of information retrieval systems.\n\nThe context does not provide details on other potential supports for AI applications (such as generation or planning), focusing only on the retrieval aspect.",
+  "search_type": "global",
+  "router_correct": true,
+  "verification": null,
+  "keyword_recall": 0.5,
+  "correctness": 0.5,
+  "grounded": 1.0,
+  "judge_reason": "The answer mentions only the retrieval role, covering part of the reference but missing embeddings, ANN search, semantic search, RAG, etc.; the retrieval claim is supported by the provided context.",
+  "latency_s": 15.99,
+  "llm_calls": 2,
+  "prompt_tokens": 531,
+  "completion_tokens": 81,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Community, 3 entities, relevance=0.52]\nThis cluster of the knowledge graph is about vector stores, which are data structures that comprise different types of vectors, specifically dense and sparse vectors. Vector stores are connected to these vector types through a comprises relationship, indicating that they are composed of or contain these vectors. The entities in this cluster represent a fundamental concept in data storage and retrieval, highlighting the importance of vector stores in managing various vector formats. Overall, the cluster focuses on the organization and representation of vectors within vector stores.\n\n---\n\n[Community, 3 entities, relevance=0.51]\nThis cluster of the knowledge graph revolves around the theme of improving document retrieval, with retriever-centric methods playing a central role in enhancing the process. These methods focus on leveraging vector databases to achieve their goal, highlighting the importance of vector databases in supporting advanced document retrieval techniques. By enhancing document retrieval, retriever-centric methods aim to increase the efficiency and effectiveness of information retrieval systems. The combination of these entities represents a key area of research in information retrieval.\n\n---\n\n[Community, 33 entities, relevance=0.49]\nThis cluster of the knowledge graph revolves around the theme of artificial intelligence, specifically the development and application of state space search, planning algorithms, and heuristics in games like Chess and Go. The entities are connected through their relationships in the development of AI systems, such as Deep Blue, AlphaGo, and MuZero, which have successfully competed against human champions in various games. These AI systems rely on large amounts of data, advanced computing infrastructure like tensor processing units, and sophisticated algorithms to outperform humans. The cluster highlights the advancements in AI research and its applications in complex problem-solving domains."
+}

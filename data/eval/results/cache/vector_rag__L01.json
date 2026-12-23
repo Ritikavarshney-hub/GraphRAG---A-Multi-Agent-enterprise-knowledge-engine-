@@ -1,0 +1,22 @@
+{
+  "system": "vector_rag",
+  "id": "L01",
+  "type": "local",
+  "multi_hop": false,
+  "question": "When was Anthropic founded, and by whom?",
+  "answer": "Based on the provided context, Anthropic was founded in **January 2021** by **seven former employees of OpenAI**, including siblings **Daniela Amodei** and **Dario Amodei**.",
+  "search_type": null,
+  "router_correct": null,
+  "verification": null,
+  "keyword_recall": 1.0,
+  "correctness": 1.0,
+  "grounded": 1.0,
+  "judge_reason": "The answer correctly states the founding date and founders, and these details are directly supported by the provided excerpts.",
+  "latency_s": 5.3,
+  "llm_calls": 1,
+  "prompt_tokens": 457,
+  "completion_tokens": 46,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Document excerpt, score=0.59]\nAnthropic was founded in January 2021 by seven former employees of OpenAI, including siblings Daniela Amodei and Dario Amodei, the latter of whom was OpenAI's Vice President of Research. They raised $124 million in May 2021. In the summer of 2022, Anthropic finished training the first version of Claude but did not immediately release it, citing a need for further internal safety testing and a desire to avoid initiating a potentially hazardous race to develop increasingly powerful AI systems. It \n\n---\n\n[Document excerpt, score=0.58]\nTITLE: Anthropic\nURL: https://en.wikipedia.org/wiki/Anthropic\n\n---\n\n[Document excerpt, score=0.50]\nIn January 2026, Anthropic introduced a division called \"Labs\", co-led by Mike Krieger, formerly the company's chief product officer. In March 2026, Anthropic launched the Anthropic Institute, a think tank studying AI, led by Jack Clark.\nThe Wall Street Journal wrote that Daniela Amodei oversees Anthropic's \"day-to-day operations and manages the executive team\" while Dario Amodei serves as its \"ideological leader\", with only one direct report.\n\n---\n\n[Document excerpt, score=0.47]\nAnthropic, PBC is an American artificial intelligence (AI) public benefit corporation headquartered in San Francisco, California. Its flagship product is Claude, a series of proprietary large language models (LLMs). In January 2021, Anthropic was founded by former members of OpenAI over disagreements on AI safety, including siblings Daniela Amodei and Dario Amodei, who are president and CEO, respectively. Anthropic's initial public offering in November 2026 was the largest ever by amount raised,"
+}

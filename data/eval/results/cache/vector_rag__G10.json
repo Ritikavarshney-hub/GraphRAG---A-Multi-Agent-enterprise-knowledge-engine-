@@ -1,0 +1,22 @@
+{
+  "system": "vector_rag",
+  "id": "G10",
+  "type": "global",
+  "multi_hop": false,
+  "question": "How do OpenAI and Anthropic compare in their history and strategy?",
+  "answer": "Based on the provided context, the comparison between OpenAI and Anthropic in terms of history and strategy is limited:\n\n**History:**\n*   **Anthropic:** Founded in January 2021 by seven former employees of OpenAI, including siblings Daniela and Dario Amodei (the latter being OpenAI's former Vice President of Research). They raised $124 million in May 2021.\n*   **OpenAI:** The context identifies it as the previous employer of Anthropic’s founders. (The context does not provide OpenAI’s own founding history, mission, or strategic statements).\n\n**Strategy:**\n*   **Anthropic:** Their goal is explicitly stated as researching AI systems’ safety and reliability, influenced by effective altruism and the rationalist community. They view advanced AI as a potential existential risk. Strategically, they delayed the release of their first Claude model to conduct internal safety testing and avoid starting a \"potentially hazardous race\" to develop powerful AI systems. The Amodei siblings left OpenAI specifically due to \"directional differences,\" implying a strategic shift toward safety.\n\n**What is missing:**\nThe context **does not contain** any information about OpenAI’s history, goals, mission, culture, or strategic approach. Therefore, a full comparison of their histories and strategies cannot be made.",
+  "search_type": null,
+  "router_correct": null,
+  "verification": null,
+  "keyword_recall": 0.6,
+  "correctness": 0.5,
+  "grounded": 1.0,
+  "judge_reason": "The answer correctly reports Anthropic details from the context but omits OpenAI history and strategy, so it is only partially correct while all statements are supported by the provided excerpts.",
+  "latency_s": 9.82,
+  "llm_calls": 1,
+  "prompt_tokens": 388,
+  "completion_tokens": 276,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Document excerpt, score=0.60]\nAnthropic was founded in January 2021 by seven former employees of OpenAI, including siblings Daniela Amodei and Dario Amodei, the latter of whom was OpenAI's Vice President of Research. They raised $124 million in May 2021. In the summer of 2022, Anthropic finished training the first version of Claude but did not immediately release it, citing a need for further internal safety testing and a desire to avoid initiating a potentially hazardous race to develop increasingly powerful AI systems. It \n\n---\n\n[Document excerpt, score=0.58]\nTITLE: OpenAI\nURL: https://en.wikipedia.org/wiki/OpenAI\n\n---\n\n[Document excerpt, score=0.53]\nIn Europe, OpenAI operates as OpenAI Ireland Ltd for residents in the EEA or Switzerland and OpenAI OpCo, LLC, a Delaware company for residents in the UK like in the US.\n\n---\n\n[Document excerpt, score=0.53]\n== Company culture ==\nAccording to Anthropic, its goal is to research AI systems' safety and reliability. The Amodei siblings were among those who left OpenAI due to directional differences.\nAnthropic's culture and the worldview of its CEO, Dario Amodei, are influenced by effective altruism and the rationalist community. Anthropic says that advanced AI could represent an existential risk to humanity. Along with other major frontier AI companies, it has faced repeated protests from those who favo"
+}

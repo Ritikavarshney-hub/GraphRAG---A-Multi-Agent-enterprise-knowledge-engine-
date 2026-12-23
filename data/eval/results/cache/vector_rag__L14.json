@@ -1,0 +1,22 @@
+{
+  "system": "vector_rag",
+  "id": "L14",
+  "type": "local",
+  "multi_hop": false,
+  "question": "When did OpenAI release ChatGPT?",
+  "answer": "Based on the context provided, OpenAI launched a free preview of ChatGPT in **December 2022**.",
+  "search_type": null,
+  "router_correct": null,
+  "verification": null,
+  "keyword_recall": 1.0,
+  "correctness": 0.0,
+  "grounded": 1.0,
+  "judge_reason": "The answer gives December 2022, which does not match the reference answer of November 2022, but the claim is supported by the provided context.",
+  "latency_s": 9.15,
+  "llm_calls": 1,
+  "prompt_tokens": 496,
+  "completion_tokens": 26,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Document excerpt, score=0.75]\nOn March 14, 2023, OpenAI released GPT-4, both as an API (with a waitlist) and as a feature of ChatGPT Plus.\nOn November 6, 2023, OpenAI launched GPTs, allowing individuals to create customized versions of ChatGPT for specific purposes, further expanding the possibilities of AI applications across various industries. On November 14, 2023, OpenAI announced they temporarily suspended new sign-ups for ChatGPT Plus due to high demand. Access for newer subscribers re-opened a month later on December \n\n---\n\n[Document excerpt, score=0.73]\nIn December 2022, OpenAI received widespread media coverage after launching a free preview of ChatGPT, its new AI chatbot based on GPT-3.5. According to OpenAI, the preview received over a million signups within the first five days. According to anonymous sources cited by Reuters in December 2022, OpenAI Global, LLC was projecting $200 million of revenue in 2023 and $1 billion in revenue in 2024.\nAfter ChatGPT was launched, Google announced a similar chatbot, Bard, amid internal concerns that Ch\n\n---\n\n[Document excerpt, score=0.69]\nOn 14 December 2026, OpenAI released Skydive, a computer use feature embedded in the desktop version of ChatGPT for macOS which uses GPT-6.1 Terra. It can use apps, edit files and perform actions on the web via speech or text.\n\n---\n\n[Document excerpt, score=0.69]\nAlso in June 2025, the DoD awarded OpenAI a $200 million one-year contract to develop AI tools for military and national security applications. OpenAI announced a new program, OpenAI for Government, to give federal, state, and local governments access to its models, including ChatGPT."
+}

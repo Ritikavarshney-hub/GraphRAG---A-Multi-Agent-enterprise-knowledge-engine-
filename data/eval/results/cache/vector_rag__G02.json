@@ -1,0 +1,22 @@
+{
+  "system": "vector_rag",
+  "id": "G02",
+  "type": "global",
+  "multi_hop": false,
+  "question": "What are the main types of machine learning?",
+  "answer": "The provided context states that machine learning approaches are \"traditionally divided into three broad categories,\" which correspond to different learning paradigms based on the nature of the \"signal\" or \"feedback\" available to the system. However, the context **does not list or name** the specific three categories (e.g., supervised, unsupervised, and reinforcement learning). It only mentions that these categories exist based on the feedback signal.\n\nTherefore, the specific names of the main types of machine learning are missing from the provided context.",
+  "search_type": null,
+  "router_correct": null,
+  "verification": null,
+  "keyword_recall": 1.0,
+  "correctness": 0.0,
+  "grounded": 1.0,
+  "judge_reason": "The answer fails to provide the main types of machine learning, contradicting the reference, though its claim about the context lacking those names is accurate.",
+  "latency_s": 9.07,
+  "llm_calls": 1,
+  "prompt_tokens": 297,
+  "completion_tokens": 107,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Document excerpt, score=0.64]\n== Approaches ==\n\nMachine learning approaches are traditionally divided into three broad categories, which correspond to learning paradigms, depending on the nature of the \"signal\" or \"feedback\" available to the learning system:\n\n---\n\n[Document excerpt, score=0.62]\nAs a scientific endeavour, machine learning grew out of the quest for artificial intelligence (AI). In the early days of AI as an academic discipline, some researchers were interested in having machines learn from data. They attempted to approach the problem with various symbolic methods, as well as what were then termed \"neural networks\"; these were mostly perceptrons and other models that were later found to be reinventions of the generalised linear models of statistics. Probabilistic reasonin\n\n---\n\n[Document excerpt, score=0.60]\n=== Generalization ===\nCharacterizing the generalisation of various learning algorithms is an active topic of current research, especially for deep learning algorithms.\n\n---\n\n[Document excerpt, score=0.59]\nSome statisticians have adopted methods from machine learning, producing the field of statistical learning."
+}

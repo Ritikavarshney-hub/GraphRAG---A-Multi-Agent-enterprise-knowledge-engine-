@@ -1,0 +1,22 @@
+{
+  "system": "graphrag",
+  "id": "L02",
+  "type": "local",
+  "multi_hop": false,
+  "question": "In what year was OpenAI founded, and who were its co-chairs?",
+  "answer": "OpenAI was founded in 2015, and its co-chairs were Elon Musk and Sam Altman.",
+  "search_type": "local",
+  "router_correct": true,
+  "verification": null,
+  "keyword_recall": 1.0,
+  "correctness": 1.0,
+  "grounded": 1.0,
+  "judge_reason": "The answer correctly states the founding year 2015 and co-chairs Elon Musk and Sam Altman, and these facts are directly supported by the retrieved document excerpts.",
+  "latency_s": 4.64,
+  "llm_calls": 2,
+  "prompt_tokens": 796,
+  "completion_tokens": 27,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Document excerpt, score=0.66]\nIn Europe, OpenAI operates as OpenAI Ireland Ltd for residents in the EEA or Switzerland and OpenAI OpCo, LLC, a Delaware company for residents in the UK like in the US.\n\n---\n\n[Document excerpt, score=0.63]\nTITLE: OpenAI\nURL: https://en.wikipedia.org/wiki/OpenAI\n\n---\n\n[Document excerpt, score=0.60]\nIn December 2015, OpenAI was founded as the nonprofit organization OpenAI, Inc., by Elon Musk, Sam Altman, Ilya Sutskever, Greg Brockman, Trevor Blackwell, Vicki Cheung, Andrej Karpathy, Durk Kingma, John Schulman, Pamela Vagata, and Wojciech Zaremba, with Musk and Altman as the co-chairs. A total of $1 billion in capital was pledged by Musk, Altman, Greg Brockman, Reid Hoffman, Jessica Livingston, Peter Thiel, Amazon Web Services (AWS), and Infosys. However, the actual capital collected signifi\n\n---\n\n[Document excerpt, score=0.60]\nIn its founding charter, OpenAI defined its mission as ensuring that artificial general intelligence (AGI) \"benefits all of humanity\", and stated an intention to collaborate openly with other institutions by making certain patents and research publicly available, but later restricted access to its most capable models, citing competitive and safety concerns. OpenAI was initially run from Brockman's living room. In September 2016, it moved to the Pioneer Building in the Mission District, San Franc\n\n---\n\n[Graph facts about 'Artificial General Intelligence']\nArtificial General Intelligence -[IS_TYPE_OF]-> Artificial Intelligence\nArtificial General Intelligence -[PART_OF]-> Artificial Intelligence\nArtificial General Intelligence -[COMPARED_TO]-> Human Intelligence\nArtificial General Intelligence -[FOUNDED_IN_RESPONSE_TO]-> Narrow AI\nArtificial General Intelligence -[SUBFIELD_STUDIES]-> General Intelligence\nArtificial General Intelligence -[RELATED_TO]-> Superintelligence\nOpenAI -[AIMS_TO_CREATE]-> Artificial General Intelligence\nOpenAI -[DEVELOPS]-> Artificial General Intelligence\nGoogle DeepMind -[AIMS_TO_CREATE]-> Artificial General Intelligence\nMeta -[AIMS_TO_CREATE]-> Artificial General Intelligence\nAI Researchers -[DIVIDED_OVER]-> Artificial General Intelligence\nElon Musk -[EXPRESSES_CONCERN_OVER]-> Artificial General Intelligence\n\n---\n\n[Graph facts about 'artificial general intelligence']\nartificial general intelligence -[BASED_ON]-> free energy principle\nOpenAI -[PURSUITS]-> artificial general intelligence\nGPT-4 -[DESCRIBED_AS]-> artificial general intelligence\n\n---\n\n[Graph facts about 'Amazon Web Services (AWS)']\nOpenAI -[FUNDED_BY]-> Amazon Web Services (AWS)"
+}

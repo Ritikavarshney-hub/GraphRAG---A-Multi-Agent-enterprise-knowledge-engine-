@@ -1,0 +1,22 @@
+{
+  "system": "vector_rag",
+  "id": "L04",
+  "type": "local",
+  "multi_hop": false,
+  "question": "Who coined the term \"machine learning\", and in what year?",
+  "answer": "Arthur Samuel coined the term \"machine learning\" in 1959.",
+  "search_type": null,
+  "router_correct": null,
+  "verification": null,
+  "keyword_recall": 1.0,
+  "correctness": 1.0,
+  "grounded": 1.0,
+  "judge_reason": "The answer matches the reference and is directly supported by the retrieved document stating Arthur Samuel coined the term in 1959.",
+  "latency_s": 10.01,
+  "llm_calls": 1,
+  "prompt_tokens": 421,
+  "completion_tokens": 17,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Document excerpt, score=0.88]\nThe term machine learning was coined in 1959 by Arthur Samuel, an IBM employee and pioneer in the field of computer gaming and artificial intelligence. The synonym self-teaching computers was also used during this time period.\n\n---\n\n[Document excerpt, score=0.66]\nMachine learning (ML), reorganised and recognised as its own field, started to flourish in the 1990s. The field changed its goal from achieving artificial intelligence to tackling solvable problems of a practical nature. It shifted focus away from the symbolic approaches it had inherited from AI, and toward methods and models borrowed from statistics, fuzzy logic, and probability theory.\n\n---\n\n[Document excerpt, score=0.66]\nAdvances in the field of deep learning have allowed neural networks, a class of statistical algorithms, to surpass many previous machine learning approaches in performance. The resulting dominance of machine learning within the field of AI from the late 2000s and early 2010s onwards was such that the terms \"machine learning\" and \"artificial intelligence\" are now often used interchangeably, even though they are not synonymous.\n\n---\n\n[Document excerpt, score=0.66]\nAs a scientific endeavour, machine learning grew out of the quest for artificial intelligence (AI). In the early days of AI as an academic discipline, some researchers were interested in having machines learn from data. They attempted to approach the problem with various symbolic methods, as well as what were then termed \"neural networks\"; these were mostly perceptrons and other models that were later found to be reinventions of the generalised linear models of statistics. Probabilistic reasonin"
+}

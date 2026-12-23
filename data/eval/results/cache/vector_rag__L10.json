@@ -1,0 +1,22 @@
+{
+  "system": "vector_rag",
+  "id": "L10",
+  "type": "local",
+  "multi_hop": false,
+  "question": "How much did Microsoft announce it would invest in OpenAI in January 2023?",
+  "answer": "In January 2023, Microsoft announced an additional $10 billion investment in OpenAI.",
+  "search_type": null,
+  "router_correct": null,
+  "verification": null,
+  "keyword_recall": 1.0,
+  "correctness": 1.0,
+  "grounded": 1.0,
+  "judge_reason": "The answer matches the reference (additional $10 billion) and is directly supported by the provided document excerpt.",
+  "latency_s": 8.88,
+  "llm_calls": 1,
+  "prompt_tokens": 553,
+  "completion_tokens": 22,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Document excerpt, score=0.80]\n=== Partnership with Microsoft ===\nFollowing its original $1 billion investment in 2019 which began an AI boom, Microsoft invested another $2 billion through 2022. On January 23, 2023, Microsoft announced an additional $10 billion investment in OpenAI over multiple years, of which a significant portion would be used to purchase compute on Microsoft Azure. These investments were made at a $29 billion valuation, double OpenAI's 2021 valuation. Later that year, Microsoft began using OpenAI models f\n\n---\n\n[Document excerpt, score=0.79]\nIn April 2025, OpenAI raised $40 billion at a $300 billion post-money valuation, which was the highest-value private technology deal in history. The financing round was led by SoftBank, with other participants including Microsoft, Coatue, Altimeter and Thrive.\nIn July 2025, the company reported annualized revenue of $12 billion. This was an increase from $3.7 billion in 2024, which was driven by ChatGPT subscriptions, which reached 20 million paid subscribers by April 2025, up from 15.5 million \n\n---\n\n[Document excerpt, score=0.78]\nIn August 2026, OpenAI said its advertising business had reached an annualized revenue run rate of $1 billion, roughly 200 days after its launch.\nIn August 2026, OpenAI announced that it had terminated API access for the AI coding tool Cursor following Cursor's acquisition by SpaceX.\n\n---\n\n[Document excerpt, score=0.77]\nThe company's financial strategy prioritizes market expansion and technological advancement over near-term profitability, with OpenAI's 2025 forecast predicting cash-flow-positive operations by 2029 and projecting revenue of approximately $200 billion by 2030.\nIn October 2025, OpenAI completed an employee share sale of up to $10 billion to existing investors which valued the company at $500 billion. The deal valued OpenAI as the most valuable privately owned company in the world—surpassing Space"
+}

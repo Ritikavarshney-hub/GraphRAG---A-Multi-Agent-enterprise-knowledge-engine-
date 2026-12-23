@@ -1,0 +1,22 @@
+{
+  "system": "vector_rag",
+  "id": "G03",
+  "type": "global",
+  "multi_hop": false,
+  "question": "How has the field of AI developed over its history?",
+  "answer": "Based on the provided context, the field of AI has developed through several distinct phases:\n\n*   **Founding (1956):** The field was established at a workshop at Dartmouth College, where the first AI program, *Logic Theorist*, was presented. Many attendees went on to lead AI research in the 1960s, producing programs that learned checkers strategies, solved algebraic word problems, and proved logical theorems.\n*   **Revival and Commercial Success (Early 1980s – 1985):** Research was revived by the commercial success of expert systems, which simulated human expert knowledge and analytical skills. By 1985, the AI market had reached over a billion dollars, and government funding for academic research was restored in the U.S. and Britain, inspired in part by Japan’s fifth-generation computer project.\n*   **Decline (1987–late 1980s):** AI fell into disrepute again following the collapse of the Lisp Machine market in 1987.\n*   **Improvement and Maturation (Late 1990s – Early 21st Century):** AI's reputation improved by shifting toward a \"narrow\" and \"formal\" focus, exploiting formal mathematical methods and finding specific solutions to specific problems. This approach enabled verifiable results and collaboration with other fields like statistics, economics, and mathematics. By 2000, solutions developed by AI researchers were widely used, though they were rarely explicitly labeled as \"artificial intelligence.\"",
+  "search_type": null,
+  "router_correct": null,
+  "verification": null,
+  "keyword_recall": 0.25,
+  "correctness": 0.5,
+  "grounded": 1.0,
+  "judge_reason": "The answer covers early history but misses later key points like post-2012 deep learning, transformers, and the 2020s generative AI boom, though its statements are supported by the provided context.",
+  "latency_s": 10.64,
+  "llm_calls": 1,
+  "prompt_tokens": 537,
+  "completion_tokens": 328,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Document excerpt, score=0.71]\n== See also ==\n\n\n== Explanatory notes ==\n\n\n== Notes ==\n\n\n== References ==\n\n\n=== Textbooks ===\n\n\n=== History of AI ===\n\n\n=== Other sources ===\n\n\n== External links ==\n\nHauser, Larry. \"Artificial Intelligence\". In Fieser, James; Dowden, Bradley (eds.). Internet Encyclopedia of Philosophy. ISSN 2161-0002. OCLC 37741658.\n\n---\n\n[Document excerpt, score=0.68]\nAI's reputation improved in the late 1990s and early 21st century by exploiting formal mathematical methods and by finding specific solutions to specific problems. This \"narrow\" and \"formal\" focus allowed researchers to produce verifiable results and collaborate with other fields (such as statistics, economics and mathematics). By 2000, solutions developed by AI researchers were being widely used, although in the 1990s they were rarely described as \"artificial intelligence\" (a tendency known as \n\n---\n\n[Document excerpt, score=0.67]\nIn the early 1980s, AI research was revived by the commercial success of expert systems, a form of AI program that simulated the knowledge and analytical skills of human experts. By 1985, the market for AI had reached over a billion dollars. At the same time, Japan's fifth generation computer project inspired the U.S. and British governments to restore funding for academic research. However, beginning with the collapse of the Lisp Machine market in 1987, AI once again fell into disrepute, and a \n\n---\n\n[Document excerpt, score=0.63]\nThe field of AI research was founded at a workshop at Dartmouth College in 1956. The first AI program, Logic Theorist, was presented at the workshop, created by future Turing Award winner Allen Newell and future Nobel Laureate Herbert A. Simon, in collaboration with J. C. Shaw. Many of the workshop attendees became the leaders of AI research in the 1960s. They and their students produced programs where computers were learning checkers strategies, solving word problems in algebra, proving logical"
+}

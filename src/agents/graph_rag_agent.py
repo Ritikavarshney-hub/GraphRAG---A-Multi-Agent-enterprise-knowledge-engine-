@@ -25,7 +25,7 @@ from src.config import settings
 from src.agents.tools import vector_search, graph_neighbors, find_matching_entities, global_search
 
 client = Groq(api_key=settings.groq_api_key)
-MODEL_NAME = "llama-3.3-70b-versatile"
+MODEL_NAME = settings.llm_model
 
 
 class GraphRAGState(TypedDict):

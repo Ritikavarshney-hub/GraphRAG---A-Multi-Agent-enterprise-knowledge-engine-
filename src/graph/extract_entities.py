@@ -14,7 +14,7 @@ from tenacity import retry, stop_after_attempt, wait_exponential
 from src.config import settings
 
 client = Groq(api_key=settings.groq_api_key)
-MODEL_NAME = "llama-3.3-70b-versatile"
+MODEL_NAME = settings.llm_model
 
 EXTRACTION_PROMPT = """You are an information extraction engine for building a knowledge graph.
 

@@ -1,0 +1,22 @@
+{
+  "system": "graphrag",
+  "id": "L09",
+  "type": "local",
+  "multi_hop": false,
+  "question": "Who wrote ELIZA, and what did it simulate?",
+  "answer": "Joseph Weizenbaum wrote ELIZA, and it simulated Rogerian psychotherapy.",
+  "search_type": "local",
+  "router_correct": true,
+  "verification": null,
+  "keyword_recall": 1.0,
+  "correctness": 1.0,
+  "grounded": 1.0,
+  "judge_reason": "The answer correctly states Joseph Weizenbaum wrote ELIZA and it simulated Rogerian psychotherapy, both supported by the retrieved document.",
+  "latency_s": 17.34,
+  "llm_calls": 2,
+  "prompt_tokens": 977,
+  "completion_tokens": 19,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Document excerpt, score=0.53]\n1960s: Some notably successful natural language processing systems developed in the 1960s were SHRDLU, a natural language system working in restricted \"blocks worlds\" with restricted vocabularies, and ELIZA, a simulation of Rogerian psychotherapy, written by Joseph Weizenbaum between 1964 and 1966. Despite using minimal information about human thought or emotion, ELIZA was able to produce interactions that appeared human-like. When the \"patient\" exceeded the very small knowledge base, ELIZA migh\n\n---\n\n[Document excerpt, score=0.39]\n1970s: During the 1970s, many programmers began to write \"conceptual ontologies\", which structured real-world information into computer-understandable data.  Examples are MARGIE (Schank, 1975), SAM (Cullingford, 1978), PAM (Wilensky, 1978), TaleSpin (Meehan, 1976), QUALM (Lehnert, 1977), Politics (Carbonell, 1979), and Plot Units (Lehnert 1981). During this time, the first chatterbots were written (e.g., PARRY).\n\n---\n\n[Document excerpt, score=0.35]\n==== Symbolic AI and its limits ====\nSymbolic AI (or \"GOFAI\") simulated the high-level conscious reasoning that people use when they solve puzzles, express legal reasoning and do mathematics. It was highly successful at some \"intelligent\" tasks such as algebra or IQ tests. In 1976, Newell and Simon proposed the physical symbol systems hypothesis: \"A physical symbol system has the necessary and sufficient means of general intelligent action.\"\n\n---\n\n[Document excerpt, score=0.35]\nWith the advent of Claude Code, vibe coding, a programming approach in which users describe desired outcomes in natural language and let an AI agent write the code, became increasingly popular. The term was coined by AI researcher Andrej Karpathy in February 2025 and rapidly gained popularity as AI coding tools became more ubiquitous.\n\n---\n\n[Graph facts about 'Physical Symbol Systems Hypothesis']\nPhysical Symbol Systems Hypothesis -[RELATED_TO]-> Symbolic AI\nNewell -[PROPOSED]-> Physical Symbol Systems Hypothesis\nSimon -[PROPOSED]-> Physical Symbol Systems Hypothesis\n\n---\n\n[Graph facts about 'Natural Language Processing']\nNatural Language Processing -[INCLUDES]-> Speech Recognition\nNatural Language Processing -[INCLUDES]-> Speech Synthesis\nNatural Language Processing -[INCLUDES]-> Machine Translation\nNatural Language Processing -[INCLUDES]-> Information Extraction\nNatural Language Processing -[INCLUDES]-> Information Retrieval\nNatural Language Processing -[INCLUDES]-> Question Answering\nArtificial Intelligence -[HAS_GOAL]-> Natural Language Processing\nDeep Learning -[IMPROVES_PERFORMANCE_IN]-> Natural Language Processing\nLarge Language Model -[USED_FOR]-> Natural Language Processing\nMargaret Masterman -[CONTRIBUTED_TO]-> Natural Language Processing\nWord Embedding -[USED_IN]-> Natural Language Processing\nTransformers -[USED_IN]-> Natural Language Processing\n\n---\n\n[Graph facts about 'Natural language processing']\nNatural language processing -[IS_SUBFIELD_OF]-> Computer science\nNatural language processing -[IS_ASSOCIATED_WITH]-> Artificial intelligence\nNatural language processing -[RELATED_TO]-> Artificial intelligence\nNatural language processing -[IS_RELATED_TO]-> Information retrieval\nNatural language processing -[IS_RELATED_TO]-> Knowledge representation\nNatural language processing -[IS_RELATED_TO]-> Computational linguistics\nTuring test -[PART_OF]-> Natural language processing"
+}
