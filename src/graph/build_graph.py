@@ -2,7 +2,7 @@
 STEP 3c: Orchestrate the full graph-building pipeline.
 
 Reads data/processed/chunks.jsonl (produced by chunk_documents.py),
-runs each chunk through Claude extraction, and writes the result into a
+runs each chunk through LLM extraction (Llama 3.3 70B via Groq), and writes the result into a
 local NetworkX graph (saved to data/processed/knowledge_graph.graphml).
 
 RESILIENCE NOTES (important for slow/unstable networks):

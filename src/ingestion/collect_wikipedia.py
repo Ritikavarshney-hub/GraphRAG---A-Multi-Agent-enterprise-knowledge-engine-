@@ -28,7 +28,7 @@ API_URL = "https://en.wikipedia.org/w/api.php"
 # Wikimedia requires a descriptive User-Agent identifying the app/contact.
 # See: https://meta.wikimedia.org/wiki/User-Agent_policy
 HEADERS = {
-    "User-Agent": "GraphRAG-Learning-Project/1.0 (educational project; contact: student@example.com)"
+    "User-Agent": "GraphRAG-Knowledge-Engine/1.0 (https://github.com/Ritikavarshney-hub/GraphRAG---A-Multi-Agent-enterprise-knowledge-engine-)"
 }
 
 # Change this list to whatever knowledge domain you want your graph to cover.
