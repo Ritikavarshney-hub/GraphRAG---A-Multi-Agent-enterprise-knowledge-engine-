@@ -1,0 +1,22 @@
+{
+  "system": "vector_rag",
+  "id": "G09",
+  "type": "global",
+  "multi_hop": false,
+  "question": "How do vector databases support AI applications?",
+  "answer": "Based on the provided context, vector databases support AI applications by storing and retrieving embeddings of data in vector space. They typically implement approximate nearest neighbor algorithms, which allow users to search for records that are semantically similar to a given input, rather than relying on exact matches. This capability supports specific AI-related use cases, including:\n\n*   Similarity search\n*   Semantic search\n*   Multi-modal search\n*   Recommendation engines\n*   Object detection",
+  "search_type": null,
+  "router_correct": null,
+  "verification": null,
+  "keyword_recall": 0.75,
+  "correctness": 0.5,
+  "grounded": 1.0,
+  "judge_reason": "The answer covers most key points but omits RAG retrieval, metadata filtering, and hybrid retrieval, though all stated claims are supported by the context.",
+  "latency_s": 9.23,
+  "llm_calls": 1,
+  "prompt_tokens": 402,
+  "completion_tokens": 93,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Document excerpt, score=0.72]\nA vector database, vector store or vector search engine is a database that stores and retrieves embeddings of data in vector space. Vector databases typically implement approximate nearest neighbor algorithms so users can search for records semantically similar to a given input, unlike traditional databases which primarily look up records by exact match. Use-cases for vector databases include similarity search, semantic search, multi-modal search, recommendations engines, object detection, and r\n\n---\n\n[Document excerpt, score=0.64]\nTITLE: Vector database\nURL: https://en.wikipedia.org/wiki/Vector_database\n\n---\n\n[Document excerpt, score=0.62]\n== Implementations ==\n\n\n== See also ==\nCurse of dimensionality – Difficulties arising when analyzing data with many aspects (\"dimensions\")\nGraph database – Database using graph structures for queries\nMachine learning – Subset of artificial intelligence\nNearest neighbor search – Optimization problem in computer science\nRecommender system – System to predict users' preferences\n\n\n== References ==\n\n\n== External links ==\nSawers, Paul (2024-04-20). \"Why vector databases are having a moment as the AI h\n\n---\n\n[Document excerpt, score=0.56]\nArtificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making. It is also a field of research spanning computer science, engineering, and mathematics that develops and studies methods and software enabling machines to perceive their environment and use learning and intelligence to take actions that maximize their chances of achieving defined goals"
+}

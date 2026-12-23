@@ -1,0 +1,22 @@
+{
+  "system": "graphrag",
+  "id": "L05",
+  "type": "local",
+  "multi_hop": false,
+  "question": "Where and in what year was the field of AI research founded?",
+  "answer": "The field of AI research was founded in 1956 at Dartmouth College.",
+  "search_type": "local",
+  "router_correct": true,
+  "verification": null,
+  "keyword_recall": 1.0,
+  "correctness": 1.0,
+  "grounded": 1.0,
+  "judge_reason": "The answer correctly states the AI field was founded in 1956 at Dartmouth College, which is directly supported by the retrieved document.",
+  "latency_s": 17.59,
+  "llm_calls": 2,
+  "prompt_tokens": 951,
+  "completion_tokens": 21,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Document excerpt, score=0.78]\nThe field of AI research was founded at a workshop at Dartmouth College in 1956. The first AI program, Logic Theorist, was presented at the workshop, created by future Turing Award winner Allen Newell and future Nobel Laureate Herbert A. Simon, in collaboration with J. C. Shaw. Many of the workshop attendees became the leaders of AI research in the 1960s. They and their students produced programs where computers were learning checkers strategies, solving word problems in algebra, proving logical\n\n---\n\n[Document excerpt, score=0.70]\n== See also ==\n\n\n== Explanatory notes ==\n\n\n== Notes ==\n\n\n== References ==\n\n\n=== Textbooks ===\n\n\n=== History of AI ===\n\n\n=== Other sources ===\n\n\n== External links ==\n\nHauser, Larry. \"Artificial Intelligence\". In Fieser, James; Dowden, Bradley (eds.). Internet Encyclopedia of Philosophy. ISSN 2161-0002. OCLC 37741658.\n\n---\n\n[Document excerpt, score=0.69]\nIn the early 1980s, AI research was revived by the commercial success of expert systems, a form of AI program that simulated the knowledge and analytical skills of human experts. By 1985, the market for AI had reached over a billion dollars. At the same time, Japan's fifth generation computer project inspired the U.S. and British governments to restore funding for academic research. However, beginning with the collapse of the Lisp Machine market in 1987, AI once again fell into disrepute, and a \n\n---\n\n[Document excerpt, score=0.67]\nAI's reputation improved in the late 1990s and early 21st century by exploiting formal mathematical methods and by finding specific solutions to specific problems. This \"narrow\" and \"formal\" focus allowed researchers to produce verifiable results and collaborate with other fields (such as statistics, economics and mathematics). By 2000, solutions developed by AI researchers were being widely used, although in the 1990s they were rarely described as \"artificial intelligence\" (a tendency known as \n\n---\n\n[Graph facts about 'Internet Encyclopedia of Philosophy']\nArtificial Intelligence -[PUBLISHED_IN]-> Internet Encyclopedia of Philosophy\nJames Fieser -[EDITS]-> Internet Encyclopedia of Philosophy\nBradley Dowden -[EDITS]-> Internet Encyclopedia of Philosophy\n\n---\n\n[Graph facts about 'Fifth generation computer project']\nFifth generation computer project -[LOCATED_IN]-> Japan\nFifth generation computer project -[INSPIRED]-> U.S. government\nFifth generation computer project -[INSPIRED]-> British government\n\n---\n\n[Graph facts about 'Artificial General Intelligence']\nArtificial General Intelligence -[IS_TYPE_OF]-> Artificial Intelligence\nArtificial General Intelligence -[PART_OF]-> Artificial Intelligence\nArtificial General Intelligence -[COMPARED_TO]-> Human Intelligence\nArtificial General Intelligence -[FOUNDED_IN_RESPONSE_TO]-> Narrow AI\nArtificial General Intelligence -[SUBFIELD_STUDIES]-> General Intelligence\nArtificial General Intelligence -[RELATED_TO]-> Superintelligence\nOpenAI -[AIMS_TO_CREATE]-> Artificial General Intelligence\nOpenAI -[DEVELOPS]-> Artificial General Intelligence\nGoogle DeepMind -[AIMS_TO_CREATE]-> Artificial General Intelligence\nMeta -[AIMS_TO_CREATE]-> Artificial General Intelligence\nAI Researchers -[DIVIDED_OVER]-> Artificial General Intelligence\nElon Musk -[EXPRESSES_CONCERN_OVER]-> Artificial General Intelligence"
+}

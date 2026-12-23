@@ -1,0 +1,22 @@
+{
+  "system": "vector_rag",
+  "id": "G05",
+  "type": "global",
+  "multi_hop": false,
+  "question": "What are the major tasks and applications of natural language processing?",
+  "answer": "Based on the provided context, the document explicitly lists \"speech rec[ognition]\" (as the excerpt is cut off) as one of the major processing tasks in an NLP system. It also identifies \"Implicit semantic role labelling\" as a task, describing it as involving the identification and disambiguation of semantic predicates and their explicit and implicit roles within a sentence.\n\nHowever, the context does not provide a complete list of the major tasks or specific details regarding the applications of natural language processing. While one document mentions that some tasks have \"direct real-world applications,\" it does not specify what those applications are. Therefore, the provided context is incomplete for fully answering the question.",
+  "search_type": null,
+  "router_correct": null,
+  "verification": null,
+  "keyword_recall": 0.25,
+  "correctness": 0.5,
+  "grounded": 1.0,
+  "judge_reason": "The answer mentions only speech recognition and semantic role labeling, covering only a small subset of the reference key points, but all statements are supported by the retrieved context.",
+  "latency_s": 9.32,
+  "llm_calls": 1,
+  "prompt_tokens": 430,
+  "completion_tokens": 138,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Document excerpt, score=0.71]\nTITLE: Natural language processing\nURL: https://en.wikipedia.org/wiki/Natural_language_processing\n\nNatural language processing (NLP) is the processing of natural language information by a computer. NLP is an intersectional subfield of computational linguistics and computer science, and is closely associated with artificial intelligence. NLP is also related to information retrieval, knowledge representation, and linguistics more broadly.\nMajor processing tasks in an NLP system include: speech rec\n\n---\n\n[Document excerpt, score=0.64]\n== Common NLP tasks ==\nThe following is a list of some of the most commonly researched tasks in natural language processing. Some of these tasks have direct real-world applications, while others more commonly serve as subtasks that are used to aid in solving larger tasks.\nThough natural language processing tasks are closely intertwined, they can be subdivided into categories for convenience. A coarse division is given below.\n\n\n=== Text and speech processing ===\n\n---\n\n[Document excerpt, score=0.61]\nAs an example, George Lakoff offers a methodology to build natural language processing (NLP) algorithms through the perspective of cognitive science, along with the findings of cognitive linguistics, with two defining aspects:\n\n---\n\n[Document excerpt, score=0.57]\nImplicit semantic role labelling\nGiven a single sentence, identify and disambiguate semantic predicates (e.g., verbal frames) and their explicit semantic roles in the current sentence (see Semantic role labelling above). Then, identify semantic roles that are not explicitly realized in the current sentence, classify them into arguments that are explicitly realized elsewhere in the text and those that are not specified, and resolve the former against the local text. A closely related task is zero"
+}

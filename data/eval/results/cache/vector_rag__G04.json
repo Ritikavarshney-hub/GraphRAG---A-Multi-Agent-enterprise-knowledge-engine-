@@ -1,0 +1,22 @@
+{
+  "system": "vector_rag",
+  "id": "G04",
+  "type": "global",
+  "multi_hop": false,
+  "question": "What are the benefits and limitations of retrieval-augmented generation?",
+  "answer": "Based on the provided context, here are the benefits of retrieval-augmented generation (RAG):\n\n*   **Access to External Information:** It enables large language models (LLMs) to retrieve and incorporate new information from external data sources and utilize additional data beyond their original training set.\n*   **Use of Specific Data:** It allows LLMs to use non-public, domain-specific, or updated information that was not available in the original training data.\n*   **Efficient Updates:** When new information becomes available, it avoids the need to retrain the model; instead, the model’s external knowledge base can simply be augmented with the updated information.\n\nThe provided context **does not mention any limitations** of retrieval-augmented generation. Therefore, the part of the question regarding limitations is missing from the source material.",
+  "search_type": null,
+  "router_correct": null,
+  "verification": null,
+  "keyword_recall": 0.75,
+  "correctness": 0.5,
+  "grounded": 1.0,
+  "judge_reason": "The answer correctly lists benefits but omits the limitations mentioned in the reference, while all stated benefits are supported by the retrieved context.",
+  "latency_s": 9.13,
+  "llm_calls": 1,
+  "prompt_tokens": 390,
+  "completion_tokens": 169,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Document excerpt, score=0.64]\nTITLE: Retrieval-augmented generation\nURL: https://en.wikipedia.org/wiki/Retrieval-augmented_generation\n\n---\n\n[Document excerpt, score=0.59]\nThe term retrieval-augmented generation (RAG) was introduced in a 2020 paper that described combining a parametric language model with a non-parametric external memory accessed through retrieval at inference time.\n\n---\n\n[Document excerpt, score=0.56]\n== Process ==\nRetrieval-augmented generation (RAG) enhances large language models (LLMs) by incorporating an information-retrieval mechanism that allows models to access and utilize additional data beyond their original training set. Ars Technica notes that \"when new information becomes available, rather than having to retrain the model, all that's needed is to augment the model's external knowledge base with the updated information\" (\"augmentation\"). IBM states that \"in the generative phase, th\n\n---\n\n[Document excerpt, score=0.49]\nRetrieval-augmented generation (RAG) is a technique that enables large language models (LLMs) to retrieve and incorporate new information from external data sources. With RAG, LLMs first refer to a specified set of documents, then respond to user queries. These documents supplement information from the LLM's pre-existing training data. This allows LLMs to use non-public, domain-specific or updated information that is not available in the LLM's original training data. For example, this enables LL"
+}

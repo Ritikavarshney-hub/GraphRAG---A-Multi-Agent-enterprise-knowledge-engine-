@@ -1,0 +1,22 @@
+{
+  "system": "graphrag",
+  "id": "G07",
+  "type": "global",
+  "multi_hop": false,
+  "question": "How are large language models built, and what are their main limitations?",
+  "answer": "Based on the provided context, here is the information regarding how large language models are built and their limitations:\n\n**How they are built:**\n*   The context indicates that the development of Large Language Models (LLMs) involves **training data**, **dataset cleaning**, and **fine-tuning**.\n*   It also references the architectural progression in AI, noting that novel architectures such as **multi-layer perceptrons** (neural networks) have outperformed traditional statistical approaches like word n-gram models.\n\n**Main limitations and concerns:**\n*   Issues related to **agency** and **safety**.\n*   Potential **misuses**, such as generating **incorrect information or being triggered by sleeper agents**.\n\n**Missing Information:**\nThe provided context does not offer a step-by-step explanation of the full construction process (e.g., specific training algorithms, hardware requirements, or pre-training phases), nor does it provide a comprehensive list of limitations beyond the specific concerns of safety, agency, and misinformation mentioned in Community 99.",
+  "search_type": "global",
+  "router_correct": true,
+  "verification": null,
+  "keyword_recall": 0.25,
+  "correctness": 0.5,
+  "grounded": 1.0,
+  "judge_reason": "The answer captures some aspects like training data and fine‑tuning but omits key points such as transformer architecture, hallucinations, bias and compute cost, while all stated claims are supported by the retrieved context.",
+  "latency_s": 15.37,
+  "llm_calls": 2,
+  "prompt_tokens": 585,
+  "completion_tokens": 214,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Community, 8 entities, relevance=0.52]\nThis cluster of the knowledge graph revolves around a research publication on Multimodal Large Language Models, authored by a team of researchers including Shukang Yin, Chaoyou Fu, Sirui Zhao, Ke Li, Xing Sun, and Tong Xu. The entities in this cluster are connected through their collaborative work on this publication, which explores the concept of multimodal large language models. The publication was featured in the National Science Review, highlighting the significance of this research in the scientific community. The cluster as a whole represents a snapshot of academic collaboration and knowledge sharing in the field of artificial intelligence.\n\n---\n\n[Community, 99 entities, relevance=0.51]\nThis cluster of the knowledge graph revolves around Large Language Models (LLMs) and their applications, limitations, and societal impact. LLMs, such as GPT-2 and PaLM, are connected to various entities, including their training data, evaluation metrics, and potential uses in areas like programming, protein design, and question answering. The relationships between these entities highlight the complexities of LLM development, including the need for dataset cleaning, fine-tuning, and addressing concerns around agency, safety, and potential misuses, such as generating incorrect information or being triggered by sleeper agents.\n\n---\n\n[Community, 3 entities, relevance=0.43]\nThis cluster represents a breakthrough in natural language processing, where a multi-layer perceptron, developed by Bengio et al., outperformed a traditional word n-gram model. The word n-gram model, a statistical approach to language modeling, was surpassed by the more advanced multi-layer perceptron, a type of neural network. This relationship highlights the progress in AI research, showcasing how novel architectures can improve upon established methods. The connection between these entities underscores the significant contribution of Bengio et al.'s work in advancing the field of language modeling."
+}

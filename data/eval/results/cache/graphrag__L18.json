@@ -1,0 +1,22 @@
+{
+  "system": "graphrag",
+  "id": "L18",
+  "type": "local",
+  "multi_hop": true,
+  "question": "Anthropic was founded by former employees of another company. Who were that company's co-chairs when it was founded?",
+  "answer": "The provided context does not contain information about the co-chairs of OpenAI when it was founded. The context only mentions that Anthropic was founded by former employees of OpenAI (including Daniela Amodei and Dario Amodei) in January 2021, but it does not identify who co-chaired or founded OpenAI.",
+  "search_type": "local",
+  "router_correct": true,
+  "verification": null,
+  "keyword_recall": 0.333,
+  "correctness": 0.0,
+  "grounded": 1.0,
+  "judge_reason": "The answer fails to provide the correct co-chairs (Elon Musk and Sam Altman) despite the reference, though its statement about missing information is supported by the given context.",
+  "latency_s": 17.45,
+  "llm_calls": 2,
+  "prompt_tokens": 1003,
+  "completion_tokens": 74,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Document excerpt, score=0.54]\nAnthropic was founded in January 2021 by seven former employees of OpenAI, including siblings Daniela Amodei and Dario Amodei, the latter of whom was OpenAI's Vice President of Research. They raised $124 million in May 2021. In the summer of 2022, Anthropic finished training the first version of Claude but did not immediately release it, citing a need for further internal safety testing and a desire to avoid initiating a potentially hazardous race to develop increasingly powerful AI systems. It \n\n---\n\n[Document excerpt, score=0.54]\nAnthropic's Long-Term Benefit Trust (LTBT) is a nonprofit purpose trust whose goal is to \"responsibly develop and maintain advanced AI for the long-term benefit of humanity.\" The trust holds the sole Class T share of the PBC, which allows it to elect a majority of the directors to Anthropic's board. The remaining board members are elected by the holders of Class A and Class F shares, voting together, with Anthropic Founders, LLC holding 50.1% of the combined voting power through its Class F shar\n\n---\n\n[Document excerpt, score=0.54]\nIn January 2026, Anthropic introduced a division called \"Labs\", co-led by Mike Krieger, formerly the company's chief product officer. In March 2026, Anthropic launched the Anthropic Institute, a think tank studying AI, led by Jack Clark.\nThe Wall Street Journal wrote that Daniela Amodei oversees Anthropic's \"day-to-day operations and manages the executive team\" while Dario Amodei serves as its \"ideological leader\", with only one direct report.\n\n---\n\n[Document excerpt, score=0.51]\nAnthropic, PBC is an American artificial intelligence (AI) public benefit corporation headquartered in San Francisco, California. Its flagship product is Claude, a series of proprietary large language models (LLMs). In January 2021, Anthropic was founded by former members of OpenAI over disagreements on AI safety, including siblings Daniela Amodei and Dario Amodei, who are president and CEO, respectively. Anthropic's initial public offering in November 2026 was the largest ever by amount raised,\n\n---\n\n[Graph facts about 'Artificial Intelligence']\nArtificial Intelligence -[INVOLVES]-> Learning\nArtificial Intelligence -[HAS_GOAL]-> Learning\nArtificial Intelligence -[INVOLVES]-> Reasoning\nArtificial Intelligence -[HAS_GOAL]-> Reasoning\nArtificial Intelligence -[INVOLVES]-> Problem-Solving\nArtificial Intelligence -[INVOLVES]-> Perception\nWikipedia -[HOSTS_ARTICLE_ABOUT]-> Artificial Intelligence\nVirtual Assistants -[POWERED_BY]-> Artificial Intelligence\nGenerative AI -[PART_OF]-> Artificial Intelligence\nGenerative AI -[PART_OF]-> Artificial Intelligence\nGenerative AI -[SUBTYPE_OF]-> Artificial Intelligence\nArtificial General Intelligence -[IS_TYPE_OF]-> Artificial Intelligence\n\n---\n\n[Graph facts about 'Artificial intelligence']\nArtificial intelligence -[CONTRIBUTES_TO]-> AI boom of the 2020s\nArtificial intelligence -[INCREASES_USE_OF]-> Fossil fuels\nArtificial intelligence -[DELAYED_CLOSING_OF]-> Coal energy\nElectricity 2024, Analysis and Forecast to 2026 -[MAKES_PROJECTIONS_FOR]-> Artificial intelligence\nMachine learning -[PART_OF]-> Artificial intelligence\nGenerative artificial intelligence -[PART_OF]-> Artificial intelligence\nAI anthropomorphism -[ATTRIBUTE_OF]-> Artificial intelligence\nAI slop -[PART_OF]-> Artificial intelligence\nFoundation model -[PART_OF]-> Artificial intelligence"
+}

@@ -42,7 +42,7 @@ TOPICS = [
     "Neural network",
     "Large language model",
     "Natural language processing",
-    "Anthropic (company)",
+    "Anthropic",
     "OpenAI",
     "Vector database",
 ]

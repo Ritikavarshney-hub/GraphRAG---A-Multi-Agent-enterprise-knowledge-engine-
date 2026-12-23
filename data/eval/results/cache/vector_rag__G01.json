@@ -1,0 +1,22 @@
+{
+  "system": "vector_rag",
+  "id": "G01",
+  "type": "global",
+  "multi_hop": false,
+  "question": "What are the main ethical concerns and risks associated with artificial intelligence?",
+  "answer": "Based on the provided context, the main ethical concerns and risks associated with artificial intelligence include:\n\n*   **Unintended consequences and risks:** As AI use has become widespread, several unintended consequences have been identified.\n*   **Exclusion of ethics and bias:** In-production systems often fail to factor ethics and bias into their training processes, particularly when algorithms are inherently unexplained (the context cuts off, implying a lack of explainability or transparency is a factor).\n*   **Existential risks:** After 2016, the study of current and future risks became a serious area of research. Some argue that focusing on these existential risks could divert attention from other AI risks.\n*   **Historical perspective on risk timing:** In the early 2010s, some experts argued that AI risks were too distant to warrant research, suggesting an ongoing debate about the immediacy of these risks.\n\n**Missing Information:**\nThe context does not provide specific examples of \"other AI risks\" (non-existential), nor does it list all main ethical frameworks in detail (only mentioning the Care and Act Framework as an example without listing its specific sub-dimensions fully within the excerpt).",
+  "search_type": null,
+  "router_correct": null,
+  "verification": null,
+  "keyword_recall": 0.4,
+  "correctness": 0.5,
+  "grounded": 1.0,
+  "judge_reason": "The answer covers only bias and existential risk, missing many key points, but the statements it makes are supported by the provided excerpts.",
+  "latency_s": 10.29,
+  "llm_calls": 1,
+  "prompt_tokens": 355,
+  "completion_tokens": 245,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Document excerpt, score=0.67]\n. However, after 2016, the study of current and future risks and possible solutions became a serious area of research. Some have argued that concerns about existential risks of AI could draw attention away from other AI risks.\n\n---\n\n[Document excerpt, score=0.63]\n=== Ethical frameworks ===\nArtificial intelligence projects can be guided by ethical considerations during the design, development, and implementation of an AI system. One example is the Care and Act Framework, developed by the Alan Turing Institute and based on the SUM values, which outlines four main ethical dimensions:\n\n---\n\n[Document excerpt, score=0.63]\n== Ethics ==\nAI has potential benefits and potential risks. AI may be able to advance science and find solutions for serious problems: Demis Hassabis of DeepMind hopes to \"solve intelligence, and then use that to solve everything else\". However, as the use of AI has become widespread, several unintended consequences and risks have been identified. In-production systems can sometimes not factor ethics and bias into their AI training processes, especially when the AI algorithms are inherently unex\n\n---\n\n[Document excerpt, score=0.63]\nIn the early 2010s, experts argued that the risks are too distant in the future to warrant research or that humans will be valuable from the perspective of a superintelligent machine"
+}

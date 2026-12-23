@@ -1,0 +1,22 @@
+{
+  "system": "vector_rag",
+  "id": "G07",
+  "type": "global",
+  "multi_hop": false,
+  "question": "How are large language models built, and what are their main limitations?",
+  "answer": "Based on the provided context, here is the answer:\n\n**How they are built:**\nLarge language models (LLMs) are a type of foundation model trained on language. Specifically regarding GPT models, the process involves first pretraining the model to predict the next word on a large amount of data, followed by fine-tuning. The training of the largest models requires substantial infrastructure.\n\n**Main limitations:**\nThe provided context **does not contain information** regarding the main limitations of large language models. While it mentions that researchers have raised concerns that frequent use could \"weaken critical thinking,\" it does not provide a list of general technical or functional limitations (such as hallucinations or bias).",
+  "search_type": null,
+  "router_correct": null,
+  "verification": null,
+  "keyword_recall": 0.75,
+  "correctness": 0.5,
+  "grounded": 0.5,
+  "judge_reason": "The answer correctly describes model building but omits key limitations, and incorrectly claims the context lacks limitation information despite mentioning cost concerns.",
+  "latency_s": 9.27,
+  "llm_calls": 1,
+  "prompt_tokens": 461,
+  "completion_tokens": 141,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Document excerpt, score=0.66]\nTITLE: Large language model\nURL: https://en.wikipedia.org/wiki/Large_language_model\n\n---\n\n[Document excerpt, score=0.59]\n== References ==\n\n\n== Further reading ==\nJurafsky, Dan, Martin, James. H. Speech and Language Processing: An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition, 3rd Edition draft, 2023.\nYin, Shukang; Fu, Chaoyou; Zhao, Sirui; Li, Ke; Sun, Xing; Xu, Tong; et al. (2024). \"A Survey on Multimodal Large Language Models\". National Science Review. 11 (12) nwae403. arXiv:2306.13549. doi:10.1093/nsr/nwae403. PMC 11645129. PMID 39679213.\n\"AI Index Report 2024 – \n\n---\n\n[Document excerpt, score=0.59]\n== Training ==\n\nAn LLM is a type of foundation model trained on language. LLMs can be trained in different ways. In particular, GPT models are first pretrained to predict the next word on a large amount of data, before being fine-tuned.\n\n\n=== Cost ===\n\nSubstantial infrastructure is necessary for training the largest models. The tendency towards larger models is visible in the list of large language models. For example, the training of GPT-2 (i.e. a 1.5-billion-parameter model) in 2019 cost $50,0\n\n---\n\n[Document excerpt, score=0.57]\nResearchers have raised concerns that frequent use of large language models could weaken critical thinking."
+}

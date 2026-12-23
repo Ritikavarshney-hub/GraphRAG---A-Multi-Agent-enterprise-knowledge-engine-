@@ -1,0 +1,22 @@
+{
+  "system": "vector_rag",
+  "id": "L07",
+  "type": "local",
+  "multi_hop": false,
+  "question": "When did Google introduce its Knowledge Graph, and which sources did it build on?",
+  "answer": "Based on the provided context, Google introduced its Knowledge Graph in **2012**. It built on sources including **DBpedia** and **Freebase**. Later, it incorporated content extracted from indexed web pages, such as **RDFa, Microdata, JSON-LD, the CIA World Factbook, Wikidata, and Wikipedia**.",
+  "search_type": null,
+  "router_correct": null,
+  "verification": null,
+  "keyword_recall": 1.0,
+  "correctness": 1.0,
+  "grounded": 1.0,
+  "judge_reason": "The answer correctly states 2012 and the primary sources DBpedia and Freebase, and all additional details are supported by the provided context.",
+  "latency_s": 8.96,
+  "llm_calls": 1,
+  "prompt_tokens": 431,
+  "completion_tokens": 70,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Document excerpt, score=0.75]\nIn 2012, Google introduced their Knowledge Graph, building on DBpedia and Freebase among other sources. They later incorporated RDFa, Microdata, JSON-LD content extracted from indexed web pages, including the CIA World Factbook, Wikidata, and Wikipedia. Entity and relationship types associated with this knowledge graph have been further organized using terms from the schema.org vocabulary. The Google Knowledge Graph became a complement to string-based search within Google, and its popularity onl\n\n---\n\n[Document excerpt, score=0.67]\nTITLE: Knowledge graph\nURL: https://en.wikipedia.org/wiki/Knowledge_graph\n\n---\n\n[Document excerpt, score=0.65]\nIn knowledge representation and reasoning, a knowledge graph is a knowledge base that uses a graph-structured data model or topology to represent and operate on data. Knowledge graphs are often used to store interlinked descriptions of entities –  objects, events, situations or abstract concepts –  while also encoding the free-form semantics or relationships underlying these entities.\nSince the development of the Semantic Web, knowledge graphs have often been associated with linked open data pro\n\n---\n\n[Document excerpt, score=0.64]\nSome early knowledge graphs were topic-specific. In 1985, Wordnet was founded, capturing semantic relationships between words and meanings – an application of this idea to language itself. In 2005, Marc Wirk founded Geonames to capture relationships between different geographic names and locales and associated entities. In 1998, Andrew Edmonds of Science in Finance Ltd in the UK created a system called ThinkBase that offered fuzzy-logic based reasoning in a graphical context.\nIn 2007, both DBped"
+}

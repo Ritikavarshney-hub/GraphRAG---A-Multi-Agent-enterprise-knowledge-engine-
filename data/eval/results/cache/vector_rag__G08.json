@@ -1,0 +1,22 @@
+{
+  "system": "vector_rag",
+  "id": "G08",
+  "type": "global",
+  "multi_hop": false,
+  "question": "What are knowledge graphs, and how are they used?",
+  "answer": "Based on the provided context, a knowledge graph is defined in two main ways:\n1.  As a digital structure that represents knowledge as concepts and the relationships between them (facts), often including an ontology to allow humans and machines to understand and reason about the contents.\n2.  As a knowledge base in knowledge representation and reasoning that uses a graph-structured data model or topology to represent and operate on data. It stores interlinked descriptions of entities (such as objects, events, situations, or abstract concepts) while encoding the free-form semantics or relationships underlying these entities.\n\nRegarding usage, **the provided context does not explicitly state how knowledge graphs are used**, other than mentioning that they allow humans and machines to \"understand and reason\" about their contents and are \"used to... operate on data.\" Specific applications or use cases are not detailed in the excerpts.",
+  "search_type": null,
+  "router_correct": null,
+  "verification": null,
+  "keyword_recall": 0.75,
+  "correctness": 0.5,
+  "grounded": 1.0,
+  "judge_reason": "The answer correctly describes knowledge graphs but omits the key usage points (search, QA, AI/RAG) mentioned in the reference.",
+  "latency_s": 9.16,
+  "llm_calls": 1,
+  "prompt_tokens": 288,
+  "completion_tokens": 176,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Document excerpt, score=0.79]\nA digital structure that represents knowledge as concepts and the relationships between them (facts). A knowledge graph can include an ontology that allows both humans and machines to understand and reason about its contents.\n\n---\n\n[Document excerpt, score=0.75]\nTITLE: Knowledge graph\nURL: https://en.wikipedia.org/wiki/Knowledge_graph\n\n---\n\n[Document excerpt, score=0.75]\nIn knowledge representation and reasoning, a knowledge graph is a knowledge base that uses a graph-structured data model or topology to represent and operate on data. Knowledge graphs are often used to store interlinked descriptions of entities –  objects, events, situations or abstract concepts –  while also encoding the free-form semantics or relationships underlying these entities.\nSince the development of the Semantic Web, knowledge graphs have often been associated with linked open data pro\n\n---\n\n[Document excerpt, score=0.73]\n== Definitions ==\nThere is no single commonly accepted definition of a knowledge graph. Most definitions view the topic through a Semantic Web lens and include these features:"
+}

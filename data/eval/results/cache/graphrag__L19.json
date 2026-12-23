@@ -1,0 +1,22 @@
+{
+  "system": "graphrag",
+  "id": "L19",
+  "type": "local",
+  "multi_hop": true,
+  "question": "Which co-developer of AlexNet was also a co-founder of OpenAI?",
+  "answer": "The provided context does not contain information about who co-developed AlexNet or which specific researchers were co-founders of OpenAI (it lists only Elon Musk and Sam Altman as co-chairs). Therefore, the context does not answer the question.\n\nMissing information:\n1. The names of the co-developers of AlexNet.\n2. The list of co-founders of OpenAI (other than co-chairs).",
+  "search_type": "local",
+  "router_correct": true,
+  "verification": null,
+  "keyword_recall": 0.0,
+  "correctness": 0.0,
+  "grounded": 1.0,
+  "judge_reason": "The system answer does not provide the correct name (Ilya Sutskever), so it is incorrect, but its claim that the context lacks the needed information is accurate.",
+  "latency_s": 18.15,
+  "llm_calls": 2,
+  "prompt_tokens": 902,
+  "completion_tokens": 90,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Document excerpt, score=0.66]\nOpenAI was founded in 2015 as a nonprofit, with Elon Musk and Sam Altman as co-chairs; Musk resigned in 2018. A for-profit subsidiary was created in 2019, and a 2025 restructuring converted the subsidiary into OpenAI Group PBC, that is 26% owned by the nonprofit OpenAI Foundation. Microsoft has invested over $13 billion into OpenAI. OpenAI partners with the US government via the Stargate Project infrastructure venture, and with the Department of Defense, Los Alamos National Laboratory, and arms \n\n---\n\n[Document excerpt, score=0.63]\nIn September 2025, OpenAI agreed to acquire the product testing startup Statsig for $1.1 billion in an all-stock deal and appointed Statsig's founding CEO Vijaye Raji as OpenAI's chief technology officer of applications. The company also announced development of an AI-driven hiring service designed to rival LinkedIn. OpenAI acquired personal finance app Roi in October 2025. In October 2025, OpenAI acquired Software Applications Incorporated, the developer of Sky, a macOS-based natural language i\n\n---\n\n[Document excerpt, score=0.63]\nBrockman met with Yoshua Bengio, one of the \"founding fathers\" of deep learning, and drew up a list of great AI researchers. Brockman was able to hire nine of them as the first employees in December 2015. OpenAI did not pay AI researchers salaries comparable to those of Facebook or Google. It also did not pay stock options which AI researchers typically get. Nevertheless, OpenAI spent $7 million on its first 52 employees in 2016. OpenAI's potential and mission drew these researchers to the firm;\n\n---\n\n[Document excerpt, score=0.60]\nIn March 2025, OpenAI reached a deal with CoreWeave to acquire $350 million worth of CoreWeave shares and access to AI infrastructure, in return for $11.9 billion paid over five years. Microsoft was already CoreWeave's biggest customer in 2024. Alongside their other business dealings, OpenAI and Microsoft were renegotiating the terms of their partnership to facilitate a potential future IPO by OpenAI, while ensuring Microsoft's continued access to advanced AI models. On May 21, 2025 OpenAI annou\n\n---\n\n[Graph facts about 'Software Applications Incorporated']\nSoftware Applications Incorporated -[DEVELOPED]-> Sky\nOpenAI -[ACQUIRED]-> Software Applications Incorporated\n\n---\n\n[Graph facts about 'The Stargate Project']\nThe Stargate Project -[JOINT_VENTURE_OF]-> OpenAI\nThe Stargate Project -[JOINT_VENTURE_OF]-> Oracle\nThe Stargate Project -[JOINT_VENTURE_OF]-> SoftBank\nThe Stargate Project -[JOINT_VENTURE_OF]-> MGX\nThe Stargate Project -[PART_OF]-> US government\nThe Stargate Project -[NAMED_AFTER]-> Stargate\nDonald Trump -[ANNOUNCED]-> The Stargate Project\n\n---\n\n[Graph facts about 'Anduril Industries']\nOpenAI -[PARTNERED_WITH]-> Anduril Industries"
+}

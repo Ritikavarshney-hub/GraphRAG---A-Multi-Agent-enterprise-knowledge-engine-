@@ -1,0 +1,22 @@
+{
+  "system": "graphrag",
+  "id": "G04",
+  "type": "global",
+  "multi_hop": false,
+  "question": "What are the benefits and limitations of retrieval-augmented generation?",
+  "answer": "Based on the provided context, the benefits of retrieval-augmented generation include:\n*   It combines the strengths of parametric language models (which provide a foundation for understanding language patterns) and non-parametric external memory (which offers additional knowledge and context).\n*   It enables more informed and accurate text generation.\n*   It enhances the overall performance of language generation tasks.\n\nThe provided context **does not mention** any limitations of retrieval-augmented generation.",
+  "search_type": "global",
+  "router_correct": true,
+  "verification": null,
+  "keyword_recall": 0.25,
+  "correctness": 0.5,
+  "grounded": 1.0,
+  "judge_reason": "The answer mentions some generic benefits that align with the context but omits the key benefits and limitations listed in the reference, though its statements are supported by the retrieved text.",
+  "latency_s": 15.09,
+  "llm_calls": 2,
+  "prompt_tokens": 556,
+  "completion_tokens": 98,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Community, 3 entities, relevance=0.50]\nThis cluster is about retrieval-augmented generation, a technique that combines the strengths of parametric language models and non-parametric external memory to generate text. The parametric language model provides a foundation for understanding language patterns, while the non-parametric external memory offers additional knowledge and context. Together, they enable more informed and accurate text generation through retrieval-augmented generation. This integration enhances the overall performance of language generation tasks.\n\n---\n\n[Community, 3 entities, relevance=0.38]\nThis cluster of the knowledge graph revolves around the concept of enhancing search performance, specifically focusing on how query expansion strategies can improve search outcomes. Query expansion strategies are connected to both search accuracy and search recall, indicating that these strategies play a crucial role in refining search results to make them more accurate and comprehensive. The relationships between these entities suggest that effective query expansion can lead to better search performance, capturing more relevant information while reducing errors. By improving both accuracy and recall, query expansion strategies contribute to a more reliable and efficient search process.\n\n---\n\n[Community, 14 entities, relevance=0.21]\nThis cluster of the knowledge graph represents a complex system of goal-seeking behaviour, where an action leads to a consequence situation, evoking an emotion that is computed from the consequence and updates a crossbar memory. The system, known as CAA, operates within both a behavioural and genetic environment, receiving inputs and producing outputs that influence its learning and development. The genetic environment provides a genome vector that contains emotions, which are also represented by backpropagated values that serve as secondary reinforcement, highlighting the intricate relationships between emotions, actions, and environments. Overall, this cluster models the dynamics of adaptive behaviour and learning in a multifaceted environment."
+}

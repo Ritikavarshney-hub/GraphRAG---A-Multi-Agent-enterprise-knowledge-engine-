@@ -1,0 +1,22 @@
+{
+  "system": "graphrag",
+  "id": "L12",
+  "type": "local",
+  "multi_hop": false,
+  "question": "What kind of algorithms do vector databases typically implement to find semantically similar records?",
+  "answer": "Vector databases typically implement approximate nearest neighbor algorithms.",
+  "search_type": "local",
+  "router_correct": true,
+  "verification": null,
+  "keyword_recall": 1.0,
+  "correctness": 1.0,
+  "grounded": 1.0,
+  "judge_reason": "The answer correctly states that vector databases use approximate nearest neighbor algorithms, which is directly supported by the retrieved documents.",
+  "latency_s": 17.79,
+  "llm_calls": 2,
+  "prompt_tokens": 712,
+  "completion_tokens": 12,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Document excerpt, score=0.70]\nA vector database, vector store or vector search engine is a database that stores and retrieves embeddings of data in vector space. Vector databases typically implement approximate nearest neighbor algorithms so users can search for records semantically similar to a given input, unlike traditional databases which primarily look up records by exact match. Use-cases for vector databases include similarity search, semantic search, multi-modal search, recommendations engines, object detection, and r\n\n---\n\n[Document excerpt, score=0.62]\nVector embeddings are mathematical representations of data in a high-dimensional space. In this space, each dimension corresponds to a feature of the data, with the number of dimensions ranging from a few hundred to tens of thousands, depending on the complexity of the data being represented. Each data item is represented by one vector in this space. Words, phrases, or entire documents, as well as images, audio, and other types of data, can all be vectorized.\nThese feature vectors may be compute\n\n---\n\n[Document excerpt, score=0.62]\n== Techniques ==\nCommon techniques for similarity search on high-dimensional vectors include:\n\nHierarchical Navigable Small World (HNSW) graphs\nLocality-sensitive hashing (LSH) and sketching\nProduct quantization (PQ)\nInverted files\nThese techniques may also be combined in vector search systems.\nIn recent benchmarks, HNSW-based implementations have been among the best performers. Conferences such as the International Conference on Similarity Search and Applications (SISAP) and the Conference on N\n\n---\n\n[Document excerpt, score=0.60]\nPerformance improves by optimizing how vector similarities are calculated. Dot products enhance similarity scoring, while approximate nearest neighbor (ANN) searches improve retrieval efficiency over K-nearest neighbors (KNN) searches.\nAccuracy may be improved with Late Interactions, which allow the system to compare words more precisely after retrieval. This helps refine document ranking and improve search relevance.\nHybrid vector approaches may be used to combine dense vector representations w\n\n---\n\n[Graph facts about 'Conference on Neural Information Processing Systems']\nConference on Neural Information Processing Systems -[FOCUSES_ON]-> Machine Learning\n\n---\n\n[Graph facts about 'approximate nearest neighbor algorithms']\nvector database -[USES]-> approximate nearest neighbor algorithms\n\n---\n\n[Graph facts about 'retrieval-augmented generation (RAG)']\nvector database -[SUPPORTS]-> retrieval-augmented generation (RAG)"
+}

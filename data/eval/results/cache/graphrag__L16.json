@@ -1,0 +1,22 @@
+{
+  "system": "graphrag",
+  "id": "L16",
+  "type": "local",
+  "multi_hop": false,
+  "question": "Who developed AlexNet, and what did it achieve in 2012?",
+  "answer": "AlexNet was developed by Alex Krizhevsky, Ilya Sutskever, and Geoffrey Hinton. In 2012, it achieved substantially improved results in the ImageNet image recognition competition, which contributed to the wider adoption of deep neural networks.",
+  "search_type": "local",
+  "router_correct": true,
+  "verification": null,
+  "keyword_recall": 1.0,
+  "correctness": 1.0,
+  "grounded": 1.0,
+  "judge_reason": "The answer correctly states the developers and 2012 achievement, and both claims are directly supported by the retrieved document excerpt.",
+  "latency_s": 17.6,
+  "llm_calls": 2,
+  "prompt_tokens": 965,
+  "completion_tokens": 57,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Document excerpt, score=0.55]\nIn 2012, AlexNet, developed by Alex Krizhevsky, Ilya Sutskever, and Geoffrey Hinton, achieved substantially improved results in the ImageNet image recognition competition, contributing to the wider adoption of deep neural networks. In 2013, Tomáš Mikolov and colleagues introduced word2vec, techniques for efficiently learning distributed vector representations of words from large text corpora. In 2014, Ian Goodfellow and colleagues introduced generative adversarial networks (GANs), a framework fo\n\n---\n\n[Document excerpt, score=0.45]\nIn June 2026, OpenAI announced partnerships with Wix, Base44, Replit, Lovable, Figma, and Emergent to support its new Sites feature in Codex, which enables users to publish outputs as hosted, interactive websites rather than local files.\nIn June 2024, Apple Inc. signed a contract with OpenAI to integrate ChatGPT features into its products as part of its new Apple Intelligence initiative.\nIn December 2024, OpenAI partnered with Anduril Industries to develop and deploy advanced artificial intellig\n\n---\n\n[Document excerpt, score=0.45]\nartificial neural networks became increasingly used for machine learning applications instead, and increasingly differed from their biological counterparts.\nIn 1969, Marvin Minsky and Seymour Papert analyzed the limitations of single-layer perceptrons in their book Perceptrons, and this critique led to a decline in funding and interest in neural-network research that some authors describe as an \"AI winter\".\nResearch on neural networks revived in the 1980s with the development and popularization \n\n---\n\n[Document excerpt, score=0.45]\nAI's reputation improved in the late 1990s and early 21st century by exploiting formal mathematical methods and by finding specific solutions to specific problems. This \"narrow\" and \"formal\" focus allowed researchers to produce verifiable results and collaborate with other fields (such as statistics, economics and mathematics). By 2000, solutions developed by AI researchers were being widely used, although in the 1990s they were rarely described as \"artificial intelligence\" (a tendency known as \n\n---\n\n[Graph facts about 'Artificial General Intelligence']\nArtificial General Intelligence -[IS_TYPE_OF]-> Artificial Intelligence\nArtificial General Intelligence -[PART_OF]-> Artificial Intelligence\nArtificial General Intelligence -[COMPARED_TO]-> Human Intelligence\nArtificial General Intelligence -[FOUNDED_IN_RESPONSE_TO]-> Narrow AI\nArtificial General Intelligence -[SUBFIELD_STUDIES]-> General Intelligence\nArtificial General Intelligence -[RELATED_TO]-> Superintelligence\nOpenAI -[AIMS_TO_CREATE]-> Artificial General Intelligence\nOpenAI -[DEVELOPS]-> Artificial General Intelligence\nGoogle DeepMind -[AIMS_TO_CREATE]-> Artificial General Intelligence\nMeta -[AIMS_TO_CREATE]-> Artificial General Intelligence\nAI Researchers -[DIVIDED_OVER]-> Artificial General Intelligence\nElon Musk -[EXPRESSES_CONCERN_OVER]-> Artificial General Intelligence\n\n---\n\n[Graph facts about 'artificial general intelligence']\nartificial general intelligence -[BASED_ON]-> free energy principle\nOpenAI -[PURSUITS]-> artificial general intelligence\nGPT-4 -[DESCRIBED_AS]-> artificial general intelligence\n\n---\n\n[Graph facts about 'Generative Adversarial Networks']\nGenerative Adversarial Networks -[PRODUCES]-> Synthetic Data\nIan Goodfellow -[INTRODUCED]-> Generative Adversarial Networks"
+}

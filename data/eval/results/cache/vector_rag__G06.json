@@ -1,0 +1,22 @@
+{
+  "system": "vector_rag",
+  "id": "G06",
+  "type": "global",
+  "multi_hop": false,
+  "question": "What approaches do AI companies use to make their models safe and aligned with human values?",
+  "answer": "Based on the provided context, AI companies and researchers use the following approaches to make models safe and aligned with human values:\n\n1.  **Designing Friendly AI:** Machines are designed from the beginning to minimize risks and make choices that benefit humans.\n2.  **Providing Ethical Principles:** The field of machine ethics provides machines with ethical principles to make ethical decisions.\n3.  **Using Ethical Frameworks:** AI projects are guided by ethical considerations during design, development, and implementation using frameworks such as the Care and Act Framework (which outlines four main ethical dimensions based on SUM values).\n4.  **Using Open-Weight Models:** While not explicitly labeled as a safety measure in the text, open-weight models (like Llama 2) allow for fine-tuning and are noted as useful for research and innovation, which supports the development of specialized and potentially safer use cases.\n\n**Missing Information:**\nThe context does not provide specific technical alignment techniques (such as Reinforcement Learning from Human Feedback - RLHF) or company-specific safety protocols beyond the general definitions of Friendly AI and ethical frameworks.",
+  "search_type": null,
+  "router_correct": null,
+  "verification": null,
+  "keyword_recall": 0.333,
+  "correctness": 0.0,
+  "grounded": 1.0,
+  "judge_reason": "The answer does not mention the reference key points like Constitutional AI, RLHF, or company safety structures, though its statements are supported by the given context.",
+  "latency_s": 9.34,
+  "llm_calls": 1,
+  "prompt_tokens": 452,
+  "completion_tokens": 227,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Document excerpt, score=0.57]\n=== Open source ===\n\nActive organisations in the AI open-source community include Hugging Face, Google, EleutherAI and Meta. Various AI models, such as Llama 2, Mistral or Stable Diffusion, have been made open-weight, meaning that their architecture and trained parameters (the \"weights\") are publicly available. Open-weight models can be freely fine-tuned, which allows companies to specialise them with their own data and for their own use-case. Open-weight models are useful for research and innov\n\n---\n\n[Document excerpt, score=0.57]\nFriendly AI are machines that have been designed from the beginning to minimise risks and to make choices that benefit humans. Eliezer Yudkowsky, who coined the term, argues that developing friendly AI should be a higher research priority: it may require a large investment and it must be completed before AI becomes an existential risk.\nMachines with intelligence have the potential to use their intelligence to make ethical decisions. The field of machine ethics provides machines with ethical prin\n\n---\n\n[Document excerpt, score=0.56]\n==== Bad actors ====\n\nArtificial intelligence provides a number of tools that are useful to bad actors, such as authoritarian governments, terrorists, criminals or rogue states. There are many ways in which AI is expected to help bad actors, some of which cannot be foreseen. For example, machine-learning AI is able to design tens of thousands of toxic molecules in a matter of hours.\n\n---\n\n[Document excerpt, score=0.55]\n=== Ethical frameworks ===\nArtificial intelligence projects can be guided by ethical considerations during the design, development, and implementation of an AI system. One example is the Care and Act Framework, developed by the Alan Turing Institute and based on the SUM values, which outlines four main ethical dimensions:"
+}

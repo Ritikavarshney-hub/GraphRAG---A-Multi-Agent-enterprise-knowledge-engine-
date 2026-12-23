@@ -1,0 +1,22 @@
+{
+  "system": "graphrag",
+  "id": "G08",
+  "type": "global",
+  "multi_hop": false,
+  "question": "What are knowledge graphs, and how are they used?",
+  "answer": "Based on the provided context, knowledge graphs represent a complex network of relationships between knowledge bases, ontologies, and graph-structured data models. They enable the representation, integration, and reasoning of knowledge from diverse sources.\n\nRegarding their usage, prominent companies like Facebook, Apple, and LinkedIn use knowledge graphs to power targeted advertising, image recognition, and semantic search. Additionally, the context notes that knowledge graphs are utilized in the broader landscape of artificial intelligence and data science, often in conjunction with developments in data reasoning and graph databases.",
+  "search_type": "global",
+  "router_correct": true,
+  "verification": null,
+  "keyword_recall": 0.5,
+  "correctness": 0.5,
+  "grounded": 1.0,
+  "judge_reason": "The answer captures the general idea of knowledge graphs and their corporate uses but omits several key points from the reference (e.g., lack of single definition, Semantic Web link, example graphs, and specific AI applications). All statements are supported by the retrieved context.",
+  "latency_s": 15.52,
+  "llm_calls": 2,
+  "prompt_tokens": 614,
+  "completion_tokens": 108,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Community, 89 entities, relevance=0.70]\nThis cluster of the knowledge graph is about the concept of knowledge graphs and their applications in various domains, including artificial intelligence, natural language processing, and data management. The entities in this cluster represent a complex network of relationships between knowledge bases, ontologies, and graph-structured data models, which enable the representation, integration, and reasoning of knowledge from diverse sources. The main theme revolves around the use of knowledge graphs by prominent companies like Facebook, Apple, and LinkedIn to power targeted advertising, image recognition, and semantic search, among other applications. The cluster also touches on the development of graph databases, data reasoning, and knowledge graph embeddings, highlighting the interconnectedness of these concepts in the broader landscape of artificial intelligence and data science.\n\n---\n\n[Community, 45 entities, relevance=0.59]\nThis cluster of the knowledge graph revolves around the theme of knowledge representation and discovery, particularly in the context of artificial intelligence and machine learning. The entities and relationships in this cluster represent various techniques, methods, and applications of knowledge discovery, including content-based indexing and retrieval, inductive logic programming, and association rule learning. These concepts are interconnected and used in various domains, such as bioinformatics, cybersecurity, and supermarket management, to enable intelligent decision-making and problem-solving. The cluster also touches on the importance of formal knowledge representations, commonsense knowledge, and background knowledge in facilitating effective knowledge discovery and machine learning.\n\n---\n\n[Community, 15 entities, relevance=0.59]\nThis cluster of the knowledge graph revolves around Bayesian networks and their applications, representing a framework for modeling complex relationships between random variables and handling uncertainty. Bayesian networks, also known as belief networks or directed acyclic graphical models, are probabilistic graphical models that enable inference, learning, and decision-making under uncertainty. They can be used to model various domains, such as speech signals and protein sequences, and are related to influence diagrams, which solve decision problems involving uncertainty. Overall, this cluster is about the representation, analysis, and application of probabilistic relationships in complex systems."
+}

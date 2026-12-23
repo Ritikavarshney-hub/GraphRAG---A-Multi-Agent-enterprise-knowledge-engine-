@@ -1,0 +1,22 @@
+{
+  "system": "vector_rag",
+  "id": "L02",
+  "type": "local",
+  "multi_hop": false,
+  "question": "In what year was OpenAI founded, and who were its co-chairs?",
+  "answer": "Based on the context provided, OpenAI was founded in **December 2015**, and its co-chairs were **Elon Musk** and **Sam Altman**.",
+  "search_type": null,
+  "router_correct": null,
+  "verification": null,
+  "keyword_recall": 1.0,
+  "correctness": 1.0,
+  "grounded": 1.0,
+  "judge_reason": "The answer correctly states the founding year (and month) and the co-chairs, both of which are directly supported by the provided context.",
+  "latency_s": 2.71,
+  "llm_calls": 1,
+  "prompt_tokens": 409,
+  "completion_tokens": 37,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Document excerpt, score=0.66]\nIn Europe, OpenAI operates as OpenAI Ireland Ltd for residents in the EEA or Switzerland and OpenAI OpCo, LLC, a Delaware company for residents in the UK like in the US.\n\n---\n\n[Document excerpt, score=0.63]\nTITLE: OpenAI\nURL: https://en.wikipedia.org/wiki/OpenAI\n\n---\n\n[Document excerpt, score=0.60]\nIn December 2015, OpenAI was founded as the nonprofit organization OpenAI, Inc., by Elon Musk, Sam Altman, Ilya Sutskever, Greg Brockman, Trevor Blackwell, Vicki Cheung, Andrej Karpathy, Durk Kingma, John Schulman, Pamela Vagata, and Wojciech Zaremba, with Musk and Altman as the co-chairs. A total of $1 billion in capital was pledged by Musk, Altman, Greg Brockman, Reid Hoffman, Jessica Livingston, Peter Thiel, Amazon Web Services (AWS), and Infosys. However, the actual capital collected signifi\n\n---\n\n[Document excerpt, score=0.60]\nIn its founding charter, OpenAI defined its mission as ensuring that artificial general intelligence (AGI) \"benefits all of humanity\", and stated an intention to collaborate openly with other institutions by making certain patents and research publicly available, but later restricted access to its most capable models, citing competitive and safety concerns. OpenAI was initially run from Brockman's living room. In September 2016, it moved to the Pioneer Building in the Mission District, San Franc"
+}

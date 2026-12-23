@@ -1,0 +1,22 @@
+{
+  "system": "graphrag",
+  "id": "L08",
+  "type": "local",
+  "multi_hop": false,
+  "question": "Which paper introduced the transformer architecture, and in what year?",
+  "answer": "The transformer architecture was introduced in 2017 by the paper \"Attention Is All You Need\".",
+  "search_type": "local",
+  "router_correct": true,
+  "verification": null,
+  "keyword_recall": 1.0,
+  "correctness": 1.0,
+  "grounded": 1.0,
+  "judge_reason": "The answer matches the reference and is directly supported by the retrieved document stating the paper and year.",
+  "latency_s": 17.86,
+  "llm_calls": 2,
+  "prompt_tokens": 872,
+  "completion_tokens": 24,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Document excerpt, score=0.38]\n=== Alternatives to transformers ===\nSince the transformer architecture was released in 2017, research has found effective recurrent architectures that mitigate some of the traditional downsides of recurrent neural networks (RNNs), such as unstable or inefficient training, while preserving their efficient inference. In particular, these typically involve using a linear recurrence, as demonstrated in architectures such as RWKV, Mamba, and Kimi Delta Attention. Transformers and RNNs have also been\n\n---\n\n[Document excerpt, score=0.37]\nAt the 2017 NeurIPS conference, Google researchers introduced the transformer architecture in their landmark paper \"Attention Is All You Need\". This paper's goal was to improve upon 2014 seq2seq technology, and was based mainly on the attention mechanism developed by Bahdanau et al. in 2014. The following year in 2018, BERT was introduced and quickly became \"ubiquitous\". Though the original transformer has both encoder and decoder blocks, BERT is an encoder-only model. Academic and research usag\n\n---\n\n[Document excerpt, score=0.32]\nartificial neural networks became increasingly used for machine learning applications instead, and increasingly differed from their biological counterparts.\nIn 1969, Marvin Minsky and Seymour Papert analyzed the limitations of single-layer perceptrons in their book Perceptrons, and this critique led to a decline in funding and interest in neural-network research that some authors describe as an \"AI winter\".\nResearch on neural networks revived in the 1980s with the development and popularization \n\n---\n\n[Document excerpt, score=0.32]\nArtificial intelligence was founded as an academic discipline in 1956. The field went through multiple cycles of optimism throughout its history, alternating with periods of disappointment and loss of funding known as AI winters. Funding and interest increased substantially after 2012, when graphics processing units (GPUs) started being used to accelerate neural networks, and deep learning outperformed previous AI techniques. This growth accelerated further after 2017 with transformer architectu\n\n---\n\n[Graph facts about 'Artificial Neural Networks']\nArtificial Neural Networks -[EXAMPLE_OF]-> Supervised Feature Learning\nArtificial Neural Networks -[PART_OF]-> Machine Learning System\nArtificial Neural Networks -[ALSO_KNOWN_AS]-> Connectionist Systems\nArtificial Neural Networks -[INSPIRED_BY]-> Biological Neural Networks\nArtificial Neural Networks -[IS_A]-> Computing Systems\nArtificial Neural Networks -[USED_FOR]-> Computer Vision\nArtificial Intelligence -[USES]-> Artificial Neural Networks\nDeep Learning -[USES]-> Artificial Neural Networks\nDeep Learning -[PART_OF]-> Artificial Neural Networks\nPerceptrons -[DISCREDITED]-> Artificial Neural Networks\nMemorization -[CONTRARY_TO]-> Artificial Neural Networks\nPhysical Neural Network -[TYPE_OF]-> Artificial Neural Networks\n\n---\n\n[Graph facts about 'Artificial neural networks']\nArtificial neural networks -[MODELED_AFTER]-> Biological neural networks\nDeep learning -[USES]-> Artificial neural networks\n\n---\n\n[Graph facts about 'artificial neural networks']\nartificial neural networks -[IMPLEMENTED_IN]-> software"
+}

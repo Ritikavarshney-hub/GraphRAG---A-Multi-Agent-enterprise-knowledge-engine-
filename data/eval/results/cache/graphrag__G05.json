@@ -1,0 +1,22 @@
+{
+  "system": "graphrag",
+  "id": "G05",
+  "type": "global",
+  "multi_hop": false,
+  "question": "What are the major tasks and applications of natural language processing?",
+  "answer": "Based on the provided context, the major tasks of natural language processing include:\n\n*   **Tokenization:** Processing language data.\n*   **Syntactic Parsing:** Generating representations of grammatical structure.\n*   **Knowledge Extraction:** Identifying and retrieving meaningful information.\n*   **Named Entity Recognition (NER):** Identifying and classifying named entities in text.\n*   **Terminology Extraction:** Identifying key terms.\n*   **Word-Sense Disambiguation (WSD):** Resolving ambiguities in word meanings.\n*   **Entity Linking:** Connecting extracted terms to specific entities or concepts.\n\nThe context does not explicitly list general \"applications\" (such as chatbots, translation, or search engines) beyond the internal applications of these tasks for text analysis, comprehension, and understanding. Specific details regarding how these tasks are applied in broader industries or end-user products are missing from the context.",
+  "search_type": "global",
+  "router_correct": true,
+  "verification": null,
+  "keyword_recall": 0.5,
+  "correctness": 0.0,
+  "grounded": 1.0,
+  "judge_reason": "The answer does not include the reference key tasks like translation, speech recognition, sentiment analysis, etc., but its listed tasks are supported by the provided context.",
+  "latency_s": 17.94,
+  "llm_calls": 2,
+  "prompt_tokens": 536,
+  "completion_tokens": 193,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Community, 4 entities, relevance=0.54]\nThis cluster of the knowledge graph revolves around Natural Language Processing (NLP) pipelines and their key components. NLP pipelines utilize tokenization to process language data, generating syntactic parses that represent the grammatical structure of the text. These syntactic parses, in turn, serve as the foundation for knowledge extraction, enabling the identification and retrieval of meaningful information from the text. The relationships between these entities highlight the sequential and interdependent nature of NLP tasks.\n\n---\n\n[Community, 3 entities, relevance=0.51]\nThis cluster of the knowledge graph revolves around natural language processing techniques, specifically focusing on how words and entities are understood and identified within text. Lexical semantics, which examines the meaning of individual words, is connected to distributional semantics, a method that analyzes word meanings based on their contexts. Both of these concepts are also related to named entity recognition (NER), a technique used to identify and classify named entities in text, indicating a strong link between semantic understanding and entity identification. Together, these entities represent a cohesive theme of text analysis and comprehension.\n\n---\n\n[Community, 5 entities, relevance=0.49]\nThis cluster of the knowledge graph revolves around natural language processing techniques, specifically those related to understanding and clarifying word meanings. Terminology extraction, a process that involves identifying key terms, is central and relies on word-sense disambiguation (WSD) to resolve ambiguities in word meanings. WSD, in turn, utilizes resources like dictionaries and WordNet to accurately determine word senses. Entity linking is also closely tied to terminology extraction, suggesting a focus on connecting extracted terms to specific entities or concepts."
+}

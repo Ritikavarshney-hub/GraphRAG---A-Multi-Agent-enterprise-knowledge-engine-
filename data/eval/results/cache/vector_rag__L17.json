@@ -1,0 +1,22 @@
+{
+  "system": "vector_rag",
+  "id": "L17",
+  "type": "local",
+  "multi_hop": false,
+  "question": "What position did Dario Amodei hold at OpenAI before co-founding Anthropic?",
+  "answer": "According to the context, Dario Amodei held the position of **Vice President of Research** at OpenAI.",
+  "search_type": null,
+  "router_correct": null,
+  "verification": null,
+  "keyword_recall": 1.0,
+  "correctness": 1.0,
+  "grounded": 1.0,
+  "judge_reason": "The answer correctly states Dario Amodei was Vice President of Research, which is directly supported by the provided context.",
+  "latency_s": 9.1,
+  "llm_calls": 1,
+  "prompt_tokens": 581,
+  "completion_tokens": 26,
+  "system_model": "qwen/qwen3.8-27b",
+  "judge_model": "openai/gpt-oss-120b",
+  "context": "[Document excerpt, score=0.59]\nAnthropic was founded in January 2021 by seven former employees of OpenAI, including siblings Daniela Amodei and Dario Amodei, the latter of whom was OpenAI's Vice President of Research. They raised $124 million in May 2021. In the summer of 2022, Anthropic finished training the first version of Claude but did not immediately release it, citing a need for further internal safety testing and a desire to avoid initiating a potentially hazardous race to develop increasingly powerful AI systems. It \n\n---\n\n[Document excerpt, score=0.55]\nIn May 2024, Chief Scientist Ilya Sutskever resigned and was succeeded by Jakub Pachocki. Co-leader Jan Leike also departed amid concerns over safety and trust. OpenAI then signed deals with Reddit, News Corp, Axios, and Vox Media. Paul Nakasone then joined the board of OpenAI.\nIn August 2024, cofounder John Schulman left OpenAI to join Anthropic, and OpenAI's president Greg Brockman took extended leave until November.\nIn September 2024, CTO Mira Murati left the company.\nIn November 2025, Lawren\n\n---\n\n[Document excerpt, score=0.55]\n== Company culture ==\nAccording to Anthropic, its goal is to research AI systems' safety and reliability. The Amodei siblings were among those who left OpenAI due to directional differences.\nAnthropic's culture and the worldview of its CEO, Dario Amodei, are influenced by effective altruism and the rationalist community. Anthropic says that advanced AI could represent an existential risk to humanity. Along with other major frontier AI companies, it has faced repeated protests from those who favo\n\n---\n\n[Document excerpt, score=0.50]\nIn January 2026, Anthropic introduced a division called \"Labs\", co-led by Mike Krieger, formerly the company's chief product officer. In March 2026, Anthropic launched the Anthropic Institute, a think tank studying AI, led by Jack Clark.\nThe Wall Street Journal wrote that Daniela Amodei oversees Anthropic's \"day-to-day operations and manages the executive team\" while Dario Amodei serves as its \"ideological leader\", with only one direct report."
+}
